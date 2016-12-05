@@ -1,0 +1,74 @@
+*** Welcome to Dynamic Surroundings!
+
+Dynamic Surroundings alters the player's *visual* and *audible* experience in Minecraft, and does not alter game *mechanics*.  The player has a high degree of control over their experience, and modpack authors can customize biome and block effects based on their need.
+
+Discussion thread can be found on the [[http://forum.feed-the-beast.com/threads/1-8-9-1-7-10-dynamic-surroundings-info-support.137359/][Feed the Beast forums]].
+
+Downloads can be found on [[http://minecraft.curseforge.com/projects/dynamic-surroundings][CurseForge]].
+
+*** Credits
++ [[http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2134067-better-rain-v0-15-bug-fixes][Better Rain mod by Wirsbo]]
++ [[http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1287376-1-4-7-aurora-rubealis-v1-0-1-auroras-in-minecraft][Aurora Rubealis by MrRube]]
++ [[http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1290546-presence-footsteps-an-overly-complicated-sound][Presence Footsteps by Hurricaaane]]
+*** Suggested Companions
++ [[http://minecraft.curseforge.com/projects/stellar-sky][Stellar Sky]]
++ [[http://minecraft.curseforge.com/projects/biomes-o-plenty][Biomes O'Plenty]]
++ [[http://minecraft.curseforge.com/projects/extrabiomesxl][ExtrabiomesXL]]
++ [[http://minecraft.curseforge.com/projects/sound-filters][Sound Filters]]
+*** Features
+
+****** Storms
+When precipitation occurs Dynamic Surroundings will generate a random storm intensity.  This intensity will affect a variety of different things:
++ The level of gray used to color the clouds and sky.
++ The "density" of the downfall.
++ Volume of sound.
+
+Furthermore, deserts will experience dust storms, and the Nether will have it's version of storms.
+****** Auroras
+Auroras trigger at night when a player is standing in a "polar" biome such as Taiga or Ice Field.  The size, shape, and coloration can change per Aurora spawned.  The brightness of an Aurora is affected by the brightness of the Moon.
+****** Biome Sounds
+Biomes can have specific sounds that play while standing in them.  The sound played can be different night or day, rain or shine.  Forests have birds chirping, beaches have waves, swamps have crickets...
+****** Block Effects
+Blocks can have a variety of effects, sound as well as visual.  Examples:
++ Lava can form lava jets on the surface which spout fire or sparks.
++ Bubbles can rise from the bottom of lakes, oceans, and ponds.
++ Soul Sand can trigger demonic laughter.
++ Wooden planks can squeak when walked upon.
++ Dust motes can fall from various blocks.
++ Steam will rise from water because of nearby lava.
+****** Footstep Acoustics
+Presence Footsteps is integrated directly within Dynamic Surroundings.  This feature generates different footstep sounds as the player walks and jumps.  The sounds played are based upon the material that the player is standing on or moving through.
+****** Player Effects
+Various effects, both sound and visual, can be triggered or suppressed:
++ Damage/Heal pop offs.  Whenever a mob gets hurt or is healed a pop-off particle will fly off around the mob indicating the amount of change.
++ Weapon swoosh. A sound gets played when striking a mob with a sword or axe.
++ Jump.  A "huh" sound will play when jumping.
++ Bow pull.  A sound gets played when a player pulls back on a bow.
++ Crafting sound.  Plays when an item is crafted by the player.
++ Heartbeat.  When a players health drops to 40% or less Steve's heart begins to beat loudly.
++ Hunger.  When a players food bar drops to 40% or less the stomach beings to rumble.
++ Potion particle swirls.  Can be turned off so they don't interfere with the players field of view.
+
+*** Screen Captures
+
+Calm Rain
+[[https://raw.githubusercontent.com/OreCruncher/DynamicSurroundings/master/docs/images/calm_rain.png]]
+
+Heavy Rain
+[[https://raw.githubusercontent.com/OreCruncher/DynamicSurroundings/master/docs/images/heavy_rain.png]]
+
+Light Snowfall
+[[https://raw.githubusercontent.com/OreCruncher/DynamicSurroundings/master/docs/images/light_snow.png]]
+
+Blowing Sand
+[[https://raw.githubusercontent.com/OreCruncher/DynamicSurroundings/master/docs/images/sandstorm.png]]
+
+Aurora w/Calm Snow
+[[https://raw.githubusercontent.com/OreCruncher/DynamicSurroundings/master/docs/images/aurora.png]]
+
+Firejets in the Nether
+[[https://raw.githubusercontent.com/OreCruncher/DynamicSurroundings/master/docs/images/firejets.png]]
+
+Steam rising from Water
+[[https://raw.githubusercontent.com/OreCruncher/DynamicSurroundings/master/docs/images/steam.png]]
+

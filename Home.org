@@ -51,7 +51,8 @@ Various effects, both sound and visual, can be triggered or suppressed:
 + Hunger.  When a players food bar drops to 40% or less the stomach beings to rumble.
 + Potion particle swirls.  Can be turned off so they don't interfere with the players field of view.
 + Potion HUD.  Replaces the Minecraft potion HUD with one that gives names and the effects remaining time.
-
+****** Speech Bubbles
+Whenever a player "speaks" in chat a speech bubble will appear above their head.
 *** Screen Captures
 
 Calm Rain

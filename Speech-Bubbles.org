@@ -3,3 +3,7 @@ Speech Bubbles are graphics that appear above a player's head when they say some
 By default Speech Bubbles are turned on.  If this feature is not wanted it can be turned off.  The behavior of the client will be based on where the feature is turned off:
 + If turned off on the server, or Dynamic Surroundings is not installed on the server clients will not receive speech bubbles.
 + If the client has speech bubbles turned off, and the server has them turned on, the client will not display speech bubbles.  This will allow other players on the server to receive them if they wish.
+Operational notes:
++ By default a client will only receive/display chat messages for players that are within 32 blocks of their location.  The range can be adjusted using the configuration.  The setting controls the server side behavior.
++ Only messages sent without a command will be displayed.  Messages sent by commands such as =/msg= or =/tell= will not since a command is being executed.
++ If you want to check it out hit F5 to get a third person perspective of your character and type in some chat text.

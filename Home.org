@@ -76,3 +76,5 @@ Firejets in the Nether
 Steam rising from Water
 [[https://raw.githubusercontent.com/OreCruncher/DynamicSurroundings/master/docs/images/steam.png]]
 
+Fireflies and Speech Bubble
+[[https://raw.githubusercontent.com/OreCruncher/DynamicSurroundings/master/docs/images/speechfireflies.png]]

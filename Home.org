@@ -15,8 +15,8 @@ Downloads can be found on [[http://minecraft.curseforge.com/projects/dynamic-sur
 *** Suggested Companions
 + [[http://minecraft.curseforge.com/projects/stellar-sky][Stellar Sky]]
 + [[http://minecraft.curseforge.com/projects/biomes-o-plenty][Biomes O'Plenty]]
-+ [[http://minecraft.curseforge.com/projects/extrabiomesxl][ExtrabiomesXL]]
 + [[http://minecraft.curseforge.com/projects/sound-filters][Sound Filters]]
++ [[https://minecraft.curseforge.com/projects/truetype-font-replacement][TrueType Font Replacement]]
 *** Features
 
 ****** Storms

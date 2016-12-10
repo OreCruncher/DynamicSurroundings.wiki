@@ -42,7 +42,7 @@ Presence Footsteps is integrated directly within Dynamic Surroundings.  This fea
 ****** Player Effects
 Various effects, both sound and visual, can be triggered or suppressed:
 + Damage/Heal pop offs.  Whenever a mob gets hurt or is healed a pop-off particle will fly off around the mob indicating the amount of change.
-+ Weapon swoosh. A sound gets played when striking a mob with a sword or axe.
++ Weapon/tool swoosh. A sound gets played when swinging around a weapon or tool.
 + Jump.  A "huh" sound will play when jumping.
 + Bow pull.  A sound gets played when a player pulls back on a bow.
 + Crafting sound.  Plays when an item is crafted by the player.

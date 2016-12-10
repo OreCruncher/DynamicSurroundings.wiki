@@ -21,7 +21,6 @@ Downloads can be found on [[http://minecraft.curseforge.com/projects/dynamic-sur
 
 ****** Storms
 When precipitation occurs Dynamic Surroundings will generate a random storm intensity.  This intensity will affect a variety of different things:
-+ The level of gray used to color the clouds and sky.
 + The "density" of the downfall.
 + Volume of sound.
 

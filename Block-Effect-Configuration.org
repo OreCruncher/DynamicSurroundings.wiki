@@ -65,7 +65,7 @@ In order to define block options the first thing that needs to be done is to cre
 		}
 #+END_EXAMPLE
 
-Internally Dynamic Surroundings uses a Json config to set the initial state of the Block Registry.  The file can be found [[https://github.com/OreCruncher/BetterRain/blob/master/src/main/resources/assets/dsurround/data/blocks.json][here]] if you are interested.
+Internally Dynamic Surroundings uses a Json config to set the initial state of the Block Registry.  The file can be found [[https://github.com/OreCruncher/DynamicSurroundings/blob/master/src/main/resources/assets/dsurround/data/blocks.json][here]] if you are interested.
 
 Not all parameter values have to be specified.  If they are not present in a config entry Dynamic Surroundings will continue to use the existing setting.  Do note, though, the higher level =entries= parameter.  This *must* be present for Dynamic Surroundings to process the file.  As an example this is the minimal do-nothing configuration Json configuration:
 

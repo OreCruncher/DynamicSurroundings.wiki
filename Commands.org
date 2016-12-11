@@ -1,5 +1,7 @@
 Dynamic Surroundings has a single command, =/ds=.  It is usable by an OP and can do several things:
 
+***** =/ds help=
+Displays help about the command.
 ***** =/ds reload=
 Reloads the Dynamic Surroundings configuration files for biomes and dimensions.  This is handy when working on your own configuration files because you do not have to restart the client every time you make a tweak.
 ***** =/ds config=

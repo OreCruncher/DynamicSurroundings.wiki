@@ -1,6 +1,6 @@
 Internally Dynamic Surroundings has a Biome Registry where it finds information related to background fog and density, fog color, whether the biome can spawn auroras, etc.  A modpack author can override what Dynamic Surroundings uses in order to provide specific biome effects.
 
-*NOTE:* The =/rain= command has an option =reload=.  This allows you to reload biome config files without having to exit Minecraft.  However, if you create a new one and add it to the =dsurround.cfg= file you will still need to restart Minecraft.
+*NOTE:* The =/ds= command has an option =reload=.  This allows you to reload biome config files without having to exit Minecraft.  However, if you create a new one and add it to the =dsurround.cfg= file you will still need to restart Minecraft.
 
 The table below describes the various parameters that can be defined:
 
@@ -22,7 +22,7 @@ In order to define biome options the first thing that needs to be done is to cre
 
 #+BEGIN_EXAMPLE
 {
-    "entries":[
+    "biomes":[
         {
             "biomeName":".*",
 	    "dust":true,

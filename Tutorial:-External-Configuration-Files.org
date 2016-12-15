@@ -1,5 +1,13 @@
 Unlike prior versions of the mod Dynamic Surroundings for 1.10.2 merged the various configuration elements into a single file.
 
+Dynamic Surroundings will load configurations from three general locations:
+
++ Internal configurations.  These are Json configuration files that are contained with the Dynamic Surroundings JAR archive file.  These configuration provide "built-in" support for various mods.
++ Resource Packs.  These are the packs that you can download and install that can customize things like graphics and sound.
++ External Configuration Files.  These are configuration files contained in the =./minecraft/config/dsurround= directory and are typically provided by other players or modpack authors to customize the experience based on their vision.
+
+Loading of these configurations occur in the order listed above.  It is possible for a given configuration file to override/modify the settings of prior configuration files.  This means that a modpack author can fully redefine the configuration based on what is needed.
+
 Steps to "hook in" an external configuration file:
 
 *STEP 1*  Create a text file in the =./minecraft/config/dsurround= directory that will contain your settings.  Make sure it has the file extension of ".json".  For the purpose of this tutorial call it "tutorial.json".
@@ -20,7 +28,7 @@ Steps to "hook in" an external configuration file:
 }
 #+END_EXAMPLE
 
-*STEP 3* Edit the =./minecraft/config/dsurround/dsurround.cfg= configuration file.  Locate and modify the "External Configuration Files" under "general". Put in the "tutorial.json" file name.
+*STEP 3* Edit the =./minecraft/config/dsurround/dsurround.cfg= configuration file.  Locate and modify the "External Configuration Files" under "general". Put in the "tutorial.json" file name.  If there is more than one configuration file each name must be on a separate line.  NO BLANK LINES PLEASE!
 #+BEGIN_EXAMPLE
     # Configuration files for customization [default: ]
     S:"External Configuration Files" <

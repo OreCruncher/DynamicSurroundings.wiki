@@ -1,6 +1,7 @@
 This information is intended to give you a quick leg up on understanding regular expressions used within the various configuration files found in Dynamic Surroundings.  It is by no means exhaustive and barely scratches the surface of what is possible.
 
 (OK, to be honest, I keep forgetting various details about regex and have this information here so I can refresh my memory.)
+
 -------
 + The period =.= is a special operator meaning "any character".  The asterisk =*= is another operator meaning "zero or more".  So when you see something like ".*swamp" it means "swamp that can have zero or more characters in front of it".
 + The plus =+= is another operator.  Since some biomes have the =+= character in the name to reference it in a regex expression you must escape it by using a couple of backslash characters: "\\\\+".

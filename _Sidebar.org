@@ -1,5 +1,6 @@
 *General*
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Aurora-Borealis][Aurora Borealis]]
++ [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Potion-HUD][Potion HUD]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Compatibility][Compatibility]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Mod-Support][Mod Support]]
 

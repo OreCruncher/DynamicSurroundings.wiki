@@ -46,5 +46,5 @@ Steps to "hook in" an external configuration file:
 For detail on the various entries can be found in other Tutorial pages:
 
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Biome-Configuration][Tutorial: Biome Configuration]]
-
++ [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Block-Configuration][Tutorial: Block Configuration]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Dimension-Configuration][Tutorial: Dimension Configuration]]

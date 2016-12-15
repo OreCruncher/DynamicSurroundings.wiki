@@ -4,7 +4,7 @@ Steps to "hook in" an external configuration file:
 
 *STEP 1*  Create a text file in the =./minecraft/config/dsurround= directory that will contain your settings.  Make sure it has the file extension of ".json".  For the purpose of this tutorial call it "tutorial.json".
 
-**STEP 2** Edit the content of the file so that it looks like the following and save it.
+*STEP 2* Edit the content of the file so that it looks like the following and save it.
 #+BEGIN_EXAMPLE
 {
     "biomes":[
@@ -20,10 +20,15 @@ Steps to "hook in" an external configuration file:
 }
 #+END_EXAMPLE
 
-**STEP 3** Edit the =./minecraft/config/dsurround/dsurround.cfg= configuration file.  Locate and modify the "External Configuration Files" under "general". Put in the "tutorial.json" file name.
+*STEP 3* Edit the =./minecraft/config/dsurround/dsurround.cfg= configuration file.  Locate and modify the "External Configuration Files" under "general". Put in the "tutorial.json" file name.
 #+BEGIN_EXAMPLE
     # Configuration files for customization [default: ]
     S:"External Configuration Files" <
         tutorial.json
      >
+#+END_EXAMPLE
+
+*STEP 4* Startup up your Minecraft client.  If you did things right you should see something like the following show up in the trace log:
+#+BEGIN_EXAMPLE
+[08:01:43] [Client thread/INFO] [dsurround/dsurround]: Executing script for mod [E:\minecraft\config\dsurround\tutorial.json]
 #+END_EXAMPLE

@@ -30,6 +30,7 @@ Steps to "hook in" an external configuration file:
 }
 #+END_EXAMPLE
 Please note that the "footsteps" entry has curly braces {} instead of brackets [].  This is intentional and not a mistake.
+
 *STEP 3* Edit the =./minecraft/config/dsurround/dsurround.cfg= configuration file.  Locate and modify the "External Configuration Files" under "general". Put in the "tutorial.json" file name.  If there is more than one configuration file each name must be on a separate line.  NO BLANK LINES PLEASE!
 #+BEGIN_EXAMPLE
     # Configuration files for customization [default: ]

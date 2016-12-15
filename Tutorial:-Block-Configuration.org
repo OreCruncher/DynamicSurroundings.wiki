@@ -71,26 +71,13 @@ Not all parameter values have to be specified.  If they are not present in a con
 
 #+BEGIN_EXAMPLE
 {
-    "entries":[
+    "blocks":[
 		
     ]
 }
 #+END_EXAMPLE
 
 It is possible to have multiple entries in the config file that match the same block.  The entries in the file are processed in order, so entries further down in the list can override the effects of entries higher in the list.
-
-Once the configuration file is created Dynamic Surroundings needs to be told to process the file during it's initialization.  To do that edit the =dsurround.cfg= file and set the =Config Files= parameter:
-
-#+BEGIN_EXAMPLE
-block {
-    # Configuration files for configuring Block Registry [default: ]
-    S:"Config Files" <
-        chisel.json
-     >
-}
-#+END_EXAMPLE
-
-In this example the =chisel.json= more than likely has configuration settings for world gen blocks like limestone so that dust motes can drop.
 
 **** Sounds
 The sound configuration for blocks is similar to that of biomes.  There are some parameters that will be different, such as "variable".

@@ -8,7 +8,7 @@ The table below describes the various parameters that can be defined:
 
 |Parameter|Value Type|Comment|
 |---------+----------+-------|
-|biomeName|String|The biome for which these options apply.  Can be a Java regex expression.|
+|biomeName|String|The biome for which these options apply.  Can be a [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Regular-Expressions][Java regex expression]].|
 |precipitation|boolean|Supports rain/snow|
 |dust|boolean|Has dust particles when raining (deserts)|
 |dustColor|String|RGB triple that describes dust fog color|
@@ -115,7 +115,7 @@ A background sound can be played while a player is standing in a biome that is c
 |Parameter|Value Type|Comment|
 |---------+----------+-------|
 |sound|String|The name of the sound resource to play.|
-|conditions|String|A Java regex expression that match the condition for playing.|
+|conditions|String|A [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Regular-Expressions][Java regex expression]] that match the condition for playing.|
 |volume|float|The volume level at which to play the sound.|
 |pitch|float|The pitch to use when playing the sound.|
 |spot|Boolean|Indicates the sound is a spot sound. *.0.5.4BETA+ DEPRECATED: Replace with "soundType":"spot"|
@@ -175,7 +175,7 @@ This rule matches all biomes that have =forest=, =cherry=, and =orchard= in thei
 This value determines what sound to play.  It is in a ResourceString format.  As an example, "dsurround:crickets" tells Minecraft to play the sound "crickets" from the mod "dsurround".  This can be any valid sound reference, whether it is from Minecraft, Dynamic Surroundings, or another mod.  For example, if you want to play the Minecart movement sound you could use "minecraft:minecart.base", or want to use the Minecraft flame sound "minecraft:fire.fire".
 
 ****** Conditions
-Currently there are three conditions that could occur singly or in combination: "day", "night", and "raining".  The =conditions= regular expression operates on a string that is built with these tokens.  For example, if it is daytime and is raining the condition string the regex will operate on is "day raining".  If the sound =conditions= regex matches the condition string the sound will be selected for play.
+The =conditions= [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Regular-Expressions][regular expression]] operates on a string that is built with various tokens that represent the player's current environment.  For example, if it is daytime and is raining the condition string the regex will operate on is "day raining".  If the sound =conditions= regex matches the condition string the sound will be selected for play.
 
 This tables describes the tokens that can be present in the condition string.  These tokens are separated by the hash =#= character.
 

@@ -1,5 +1,6 @@
 *General*
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Aurora-Borealis][Aurora Borealis]]
++ [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Compatibility][Compatibility]]
 
 *Commands*
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Commands][/ds]]

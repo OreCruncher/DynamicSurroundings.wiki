@@ -1,5 +1,7 @@
 It is assumed that you are familiar with Json.  If you wish to learn some internet searching on "json tutorials" will give a wealth of information.
 
+It is also assumed that you have some familiarity with Java regex notation.  Regular expressions are used by the configuration system to match up configuration entries with biomes and to select with effects to play based on player environmental conditions.
+
 Dynamic Surroundings will load configurations from three general locations:
 
 + Internal configurations.  These are Json configuration files that are contained with the Dynamic Surroundings JAR archive file.  These configurations provide [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Mod-Support]["built-in" support for various mods]].

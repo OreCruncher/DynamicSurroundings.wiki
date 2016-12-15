@@ -1,6 +1,6 @@
 A BlockClass is a collection of footstep sound effect data that can be applied to a block.  These are built-in and can be tagged to any block.  The table below lists the block classes available and as well as a Vanilla block that can be used to check out the sound in the game.
 
-You will noticed that some of the block class entries have comma separated values.  This means that multiple sounds may play concurrently to give an effect.  For example, Anvils have a class of "metalcompressed,hardmetal" meaning that the sound profiles of "metalcompressed" and "hardmetal" will play.
+You will noticed that some of the block class entries have comma separated values.  These are composites means that multiple sounds may play concurrently to give an effect.  For example, Anvils have a class of "metalcompressed,hardmetal" meaning that the sound profiles of "metalcompressed" and "hardmetal" will play.
 
 |Block Class|Vanilla Block|Comment|
 |-----------|-------------|-------|
@@ -48,11 +48,11 @@ You will noticed that some of the block class entries have comma separated value
 |stoneutility|Enchanting Table||
 |metalcompressed|Anvil||
 |metalsubparts|Iron Door||
-|metalcompressed,hardmetal|Anvil||
-|stoneutility,glass|Daylight Detector||
-|stone,snow|Packed Ice||
-|rug,straw,squeakywood|Standing Banner||
-|rug,straw|Wall Banner||
+|metalcompressed,hardmetal|Anvil|Composite sound|
+|stoneutility,glass|Daylight Detector|Composite sound|
+|stone,snow|Packed Ice|Composite sound|
+|rug,straw,squeakywood|Standing Banner|Composite sound|
+|rug,straw|Wall Banner|Composite sound|
 |#sapling|Tree Sapling||
 |#reed|Canes||
 |#wheat|Wheat growth profile|Strawlike sounds based on growth level|

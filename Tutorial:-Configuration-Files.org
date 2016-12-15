@@ -1,8 +1,8 @@
-Unlike prior versions of the mod Dynamic Surroundings for 1.10.2 merged the various configuration elements into a single file.
+It is assumed that you are familiar with Json.  If you wish to learn some internet searching on "json tutorials" will give a wealth of information.
 
 Dynamic Surroundings will load configurations from three general locations:
 
-+ Internal configurations.  These are Json configuration files that are contained with the Dynamic Surroundings JAR archive file.  These configuration provide [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Mod-Support]["built-in" support for various mods]].
++ Internal configurations.  These are Json configuration files that are contained with the Dynamic Surroundings JAR archive file.  These configurations provide [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Mod-Support]["built-in" support for various mods]].
 + Resource Packs.  These are the packs that you can download and install that can customize things like graphics and sound.
 + External Configuration Files.  These are configuration files contained in the =./minecraft/config/dsurround= directory and are typically provided by other players or modpack authors to customize the experience based on their vision.
 

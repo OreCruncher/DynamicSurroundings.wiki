@@ -19,52 +19,57 @@ In order to define block options the first thing that needs to be done is to cre
 
 #+BEGIN_EXAMPLE
 {
-    "blocks":[
-	{
-            "blocks":[
-		"minecraft:water"
-	    ],
-	    "effects":[
+	"blocks":[
 		{
-			"effect":"steam",
-			"chance":10
+			"blocks":[
+				"minecraft:water"
+			],
+			"effects":[
+				{
+					"effect":"steam",
+					"chance":10
+				},
+				{
+					"effect":"bubble",
+					"chance":1800
+				}
+				
+			]
+			
 		},
 		{
-			"effect":"bubble",
-			"chance":1800
-		}
+			"blocks":[
+				"minecraft:ice",
+				"minecraft:packed_ice"
+			],
+			"chance":10000,
+			"sounds":[
+				{
+					"sound":"dsurround:ice",
+					"volume":0.3,
+					"pitch":1.0,
+					"variable":false
+				}
 				
-	    ]
-	},
-	{
-		"blocks":[
-			"minecraft:ice",
-			"minecraft:packed_ice"
-		],
-		"chance":10000,
-		"sounds":[
-			{
-				"sound":"dsurround:ice",
-				"volume":0.3,
-				"pitch":1.0,
-				"variable":false
-			}
-		]
-	},
-	{
-		"blocks":[
-			"minecraft:red_flower:*",
-			"minecraft:yellow_flower:*",
-			"minecraft:double_plant:*"
-		],
-		"effects":[
-			{
-				"effect":"firefly",
-				"chance":50
-			}
-		]
-	}
-    ]
+			]
+			
+		},
+		{
+			"blocks":[
+				"minecraft:red_flower:*",
+				"minecraft:yellow_flower:*",
+				"minecraft:double_plant:*"
+			],
+			"effects":[
+				{
+					"effect":"firefly",
+					"chance":50
+				}
+				
+			]
+			
+		}
+	]
 }
 #+END_EXAMPLE
 

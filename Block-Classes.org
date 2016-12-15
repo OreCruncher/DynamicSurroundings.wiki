@@ -53,6 +53,6 @@ A BlockClass is a collection of footstep sound effect data that can be applied t
 |rug,straw|Wall Banner||
 |#sapling|Tree Sapling||
 |#reed|Canes||
-|#wheat|Wheat growth profile||
-|#crop|Carrot growth profile||
+|#wheat|Wheat growth profile|Strawlike sounds based on growth level|
+|#crop|Carrot growth profile|Plantlike sounds based on growth level|
 |#fence|Wooden Fence||

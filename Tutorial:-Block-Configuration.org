@@ -1,3 +1,5 @@
+This tutorial assumes that you have already created a Json configuration file.  If you haven't please read [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-External-Configuration-Files][Tutorial: External Configuration Files]].
+
 Internally Dynamic Surroundings has a Block Registry where it finds information related to spot sounds that can be played at a block as well as special particle effects such as dropping dust motes.  Using Json configuration files an author can modify default behavior or add new blocks to the system.
 
 The table below describes the various parameters that can be defined in the Json configuration file:

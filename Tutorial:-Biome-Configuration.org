@@ -118,10 +118,9 @@ A background sound can be played while a player is standing in a biome that is c
 |conditions|String|A [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Regular-Expressions][Java regex expression]] that match the condition for playing.|
 |volume|float|The volume level at which to play the sound.|
 |pitch|float|The pitch to use when playing the sound.|
-|spot|Boolean|Indicates the sound is a spot sound. *.0.5.4BETA+ DEPRECATED: Replace with "soundType":"spot"|
-|soundType|String|*.0.5.4BETA+ Indicates the type of sound. Possible values are "background", "spot", and "periodic".  Defaults to "background" if not specified.|
+|soundType|String|Indicates the type of sound. Possible values are "background", "spot", and "periodic".  Defaults to "background" if not specified.|
 |repeatDelay|Integer|Number of ticks to delay when submitting sound when looping.|
-|repeatDelayRandom|Integer|*.0.5.4BETA+ Optional number of ticks to randomly delay; added to repeatDelay to get an effective delay amount.|
+|repeatDelayRandom|Integer|Optional number of ticks to randomly delay; added to repeatDelay to get an effective delay amount.|
 |weight|Integer|Selection weight of the spot sound if more than one can be selected.|
 
 Before we get into the nitty gritty details here are some examples from the internal Dynamic Surroundings configuration Json:

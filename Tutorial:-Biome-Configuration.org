@@ -36,13 +36,13 @@ In order to define biome options the first thing that needs to be done is to cre
 }
 #+END_EXAMPLE
 
-In the example above the =biomeName= is ".*".  This is a Java regex expression that essentially matches *any* biome name.  The result of this configuration is that every biome registered with Minecraft will have a dust effect when it is raining, and will have a background fog that is tinted a greenish color.  If you are not familiar with regex the =biomeName= could have been explicit, such as "Swampland".  In this case it would only match a biome that has the exact name of "Swampland".  Internally Dynamic Surroundings uses a Json config to set the initial state of the biomes in the Biome Registry.  The file can be found [[https://github.com/OreCruncher/BetterRain/blob/master/src/main/resources/assets/dsurround/data/dsurround.json][here]] if you are interested.
+In the example above the =biomeName= is ".*".  This is a Java regex expression that essentially matches *any* biome name.  The result of this configuration is that every biome registered with Minecraft will have a dust effect when it is raining, and will have a background fog that is tinted a greenish color.  If you are not familiar with regex the =biomeName= could have been explicit, such as "Swampland".  In this case it would only match a biome that has the exact name of "Swampland".  Internally Dynamic Surroundings uses a Json config to set the initial state of the biomes in the Biome Registry.  The file can be found [[https://github.com/OreCruncher/DynamicSurroundings/blob/master/src/main/resources/assets/dsurround/data/dsurround.json][here]] if you are interested.
 
 Not all parameter values have to be specified.  If they are not present in a config entry Dynamic Surroundings will continue to use the existing setting.  Do note, though, the higher level =entries= parameter.  This *must* be present for Dynamic Surroundings to process the file.  As an example this is the minimal do-nothing configuration Json configuration:
 
 #+BEGIN_EXAMPLE
 {
-    "entries":[
+    "biomes":[
 		
     ]
 }
@@ -54,21 +54,7 @@ The selection of a fog density can be a bit tricky.  There is no hard fast calcu
 
 It is possible to have multiple entries in the config file that match the same biome.  The entries in the file are processed in order, so entries further down in the list can override the effects of entries higher in the list.  This makes it possible to do things like "All biomes that look like this have these parameters, except for this one because it is special".  It is possible to accomplish the same effect with regex, but sometimes it is easier to spell it out.
 
-Once the configuration file is created Dynamic Surroundings needs to be told to process the file during it's initialization.  To do that edit the =dsurround.cfg= file and set the =Config Files= parameter:
-
-#+BEGIN_EXAMPLE
-biomes {
-    # Configuration files for configuring Biome Registry [default: ]
-    S:"Config Files" <
-        BoP.json
-        apocalypse.json
-     >
-}
-#+END_EXAMPLE
-
-In this example there are two external configuration files =BoP.json= and =apocalypse.json=.  BetterRain will load and process each of these config files, in order.  This means that it would be possible for =apocalypse.json= to override what =BoP.json= has configured.  This is useful for when someone comes up with general settings in support of a mod (such as Biomes O'Plenty), but wants to make some tweaks to give it an "end of the world" or apocalyptic feel.
-
-**** More Examples
+**** Examples
 
 Set a general background haze for all biomes.  Good for the wasteland type feel.
 #+BEGIN_EXAMPLE
@@ -86,7 +72,7 @@ Set a general background haze for all biomes.  Good for the wasteland type feel.
 Set a biome fog for magical biomes that is blue in color but less dense than swamps:
 #+BEGIN_EXAMPLE
 {
-    "entries":[
+    "biomes":[
         {
             "biomeName":"(?i).*magic.*",
 	    "fog":true,
@@ -100,7 +86,7 @@ Make it so auroras can trigger when a player is standing in a Plains biome:
 
 #+BEGIN_EXAMPLE
 {
-    "entries":[
+    "biomes":[
         {
             "biomeName":"Plains",
 	    "aurora":true
@@ -112,7 +98,7 @@ Precipitation sucks.  Turn off rain/snow textures and water splashes.  Good for 
 
 #+BEGIN_EXAMPLE
 {
-    "entries":[
+    "biomes":[
         {
             "biomeName":".*",
 	    "precipitation":false
@@ -234,7 +220,7 @@ Sometimes a modpack author wants to reset the sound configuration for a biome be
 
 #+BEGIN_EXAMPLE
 {
-    "entries":[
+    "biomes":[
         {
             "biomeName":".*",
             "soundReset":true,
@@ -251,10 +237,7 @@ Sometimes a modpack author wants to reset the sound configuration for a biome be
 
 This entry will cause currently configured sound information to be removed from all biomes.  After that, a new sound will be defined for each, in this case a "dsurround:wind" sound that will play at a low volume regardless of the current conditions.
 
-****** Spot (*.0.5.4BETA DEPRECATED; replace with "soundType")
-Indicates the sound is a spot sound.  Spot sounds randomly occur when a player stands in the biome.  The frequency of this occurrence is determined by the =spotSoundChance= setting for the biome.  Like background biome sounds, multiple spot sounds can be configured along with conditions.  If more than one spot sound is configured and eligible for play, Dynamic Surrounds will randomly select one for play.
-
-****** SoundType (*.0.5.4BETA+)
+****** SoundType
 Indicates the type of sound this entry represents.  The following are the possible sound types:
 
 |SoundType|Comment|
@@ -267,7 +250,7 @@ Indicates the type of sound this entry represents.  The following are the possib
 ****** RepeatDelay
 The number of ticks to delay between sound plays.  Sometimes there needs to be spacing when playing a sound, such as the stomach rumble when a player is hungry.
 
-****** RepeatDelayRandom (*.0.5.4BETA+)
+****** RepeatDelayRandom
 An additional random number of ticks that will be added to repeatDelay when calculating the number of ticks to delay for the next play interval.  For example, if repeatDelay is 300, and repeatDelayRandom is 1000, the effective delay amount will be 300-1299 ticks.
 
 ****** Weight

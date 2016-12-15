@@ -1,5 +1,7 @@
 A BlockClass is a collection of footstep sound effect data that can be applied to a block.  These are built-in and can be tagged to any block.  The table below lists the block classes available and as well as a Vanilla block that can be used to check out the sound in the game.
 
+You will noticed that some of the block class entries have comma separated values.  This means that multiple sounds may play concurrently to give an effect.  For example, Anvils have a class of "metalcompressed,hardmetal" meaning that the sound profiles of "metalcompressed" and "hardmetal" will play.
+
 |Block Class|Vanilla Block|Comment|
 |-----------|-------------|-------|
 |NOT_EMITTER|Flowers|Block does not emit a sound|

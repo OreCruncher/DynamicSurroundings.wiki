@@ -2,6 +2,8 @@ A BlockClass is a collection of footstep sound effect data that can be applied t
 
 You will noticed that some of the block class entries have comma separated values.  These are composites means that multiple sounds may play concurrently to give an effect.  For example, Anvils have a class of "metalcompressed,hardmetal" meaning that the sound profiles of "metalcompressed" and "hardmetal" will play.
 
+Block class entries that are prefixed with a "#" indicate a complex sound profile.  For example, "#crop" is a sound profile for crops like Carrots and Potatoes.  Each of these crops have various growth stages, and each stage has it's own unique sound.  From a configuration file perspective it is easier to indicate it's a "#crop" rather than creating 7 different entries for each crop.
+
 |Block Class|Vanilla Block|Comment|
 |-----------|-------------|-------|
 |NOT_EMITTER|Flowers|Block does not emit a sound|

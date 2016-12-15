@@ -1,4 +1,8 @@
+*General*
+
+
 *Tutorials*
++ [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Configuration-Files][Tutorial: Configuration Files]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Biome-Configuration][Tutorial: Biome Configuration]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Block-Configuration][Tutorial: Block Configuration]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Dimension-Configuration][Tutorial: Dimension Configuration]]

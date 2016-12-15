@@ -43,6 +43,8 @@ Steps to "hook in" an external configuration file:
 
 *STEP 5* Edit the =tutorial.json= file with the changes you wish to make.  You can reload the configuration without exiting the client by issuing the =/ds reload= command.  Note that you will have to be in creative mode to execute the command.
 
+As mentioned prior Dynamic Surroundings uses the same style configuration file to provide support for Vanilla blocks as well as the common Forge ore dictionary names.  You can look at that file [[https://github.com/OreCruncher/DynamicSurroundings/blob/master/src/main/resources/assets/dsurround/data/mcp.json][here]].
+
 For detail on the various entries can be found in other Tutorial pages:
 
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Biome-Configuration][Tutorial: Biome Configuration]]

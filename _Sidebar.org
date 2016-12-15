@@ -10,6 +10,7 @@
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Commands][/ds]]
 
 *Tutorials*
++ [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Regular-Expressions][Regular Expressions]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Configuration-Files][Tutorial: Configuration Files]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Biome-Configuration][Tutorial: Biome Configuration]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Block-Configuration][Tutorial: Block Configuration]]

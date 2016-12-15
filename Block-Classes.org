@@ -7,12 +7,12 @@ A BlockClass is a collection of footstep sound effect data that can be applied t
 |_SWIM||Player swimming in water|
 |straw|Fully grown wheat||
 |brush_straw_transition|Rose Bush bottom block||
-|brush|||
+|brush|Tall grass||
 |fire|Fire||
 |rails|Tracks||
 |grass|Grass||
-|organic_solid|||
-|organic_dry|||
+|organic_solid|Pumpkin||
+|organic_dry|Cocoa||
 |dirt|Dirt||
 |stone|Cobblestone||
 |wood|Logs||
@@ -22,13 +22,13 @@ A BlockClass is a collection of footstep sound effect data that can be applied t
 |ore|Iron Ore||
 |leaves|Leaves||
 |glass|Glass||
-|mud|||
+|mud|Sponge||
 |glowstone|Glowstone||
-|stonemachine|Furnace||
-|composite|Diamond||
+|stonemachine|Dispenser||
+|composite|Diamond Block||
 |sandstone|Sandstone||
 |rug|Carpet||
-|wood_sticky|||
+|wood_sticky|Sticky Piston Head||
 |hardmetal|Iron Block||
 |brickstone|Stone Bricks||
 |marble|Quartz Block||
@@ -40,12 +40,12 @@ A BlockClass is a collection of footstep sound effect data that can be applied t
 |ladder|Ladder||
 |ladder_default|||
 |snow|Snow||
-|organic|||
+|organic|Nether Wart Block||
 |quicksand|Soul Sand||
 |waterfine|Lily Pad||
-|stoneutility|||
-|metalcompressed|||
-|metalsubparts|||
+|stoneutility|Enchanting Table||
+|metalcompressed|Anvil||
+|metalsubparts|Iron Door||
 |metalcompressed,hardmetal|Anvil||
 |stoneutility,glass|Daylight Detector||
 |stone,snow|Packed Ice||
@@ -53,6 +53,6 @@ A BlockClass is a collection of footstep sound effect data that can be applied t
 |rug,straw|Wall Banner||
 |#sapling|Tree Sapling||
 |#reed|Canes||
-|#wheat|Plants with a growth profile||
-|#crop|Plants with a growth profile||
+|#wheat|Wheat growth profile||
+|#crop|Carrot growth profile||
 |#fence|Wooden Fence||

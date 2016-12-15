@@ -1,3 +1,8 @@
+There are two ways that Dynamic Surroundings provides sound and effect support for a modded block:
+
++ Using the Forge dictionary ore assocations.  For example, if a modded block is added to the "woodPlanks" dictionary entry then it will have the same footstep sounds as Minecraft's wood planks.
++ Built-in support.  This will be needed to get extra effects, like floor squeaks when walked upon.
+
 The following mods have "built-in" support for the versions listed.
 
 

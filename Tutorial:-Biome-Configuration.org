@@ -1,3 +1,5 @@
+This tutorial assumes that you have already created a Json configuration file.  If you haven't please read [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-External-Configuration-Files][Tutorial: External Configuration Files]].
+
 Internally Dynamic Surroundings has a Biome Registry where it finds information related to background fog and density, fog color, whether the biome can spawn auroras, etc.  A modpack author can override what Dynamic Surroundings uses in order to provide specific biome effects.
 
 *NOTE:* The =/ds= command has an option =reload=.  This allows you to reload biome config files without having to exit Minecraft.  However, if you create a new one and add it to the =dsurround.cfg= file you will still need to restart Minecraft.

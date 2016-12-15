@@ -1,0 +1,29 @@
+Unlike prior versions of the mod Dynamic Surroundings for 1.10.2 merged the various configuration elements into a single file.
+
+Steps to "hook in" an external configuration file:
+
+1.  Create a text file in the =./minecraft/config/dsurround= directory that will contain your settings.  Make sure it has the file extension of ".json".  For the purpose of this tutorial call it "tutorial.json".
+
+2.  Edit the content of the file so that it looks like the following and save it.
+#BEGIN_EXAMPLE
+{
+    "biomes":[
+    ],
+    "blocks":[
+    ],
+    "dimensions":[
+    ],
+    "footsteps":{
+    },
+    "forgeMappings":[
+    ]
+}
+#END_EXAMPLE
+
+3.  Edit the =./minecraft/config/dsurround/dsurround.cfg= configuration file.  Locate and modify the "External Configuration Files" under "general". Put in the "tutorial.json" file name.
+#BEGIN_EXAMPLE
+    # Configuration files for customization [default: ]
+    S:"External Configuration Files" <
+        tutorial.json
+     >
+#END_EXAMPLE

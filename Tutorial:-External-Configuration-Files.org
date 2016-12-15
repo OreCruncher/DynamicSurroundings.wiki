@@ -32,3 +32,8 @@ Steps to "hook in" an external configuration file:
 #+BEGIN_EXAMPLE
 [08:01:43] [Client thread/INFO] [dsurround/dsurround]: Executing script for mod [E:\minecraft\config\dsurround\tutorial.json]
 #+END_EXAMPLE
+
+*STEP 5* Edit the =tutorial.json= file with the changes you wish to make.  You can reload the configuration without exiting the client by issuing the =/ds reload= command.  Note that you will have to be in creative mode to execute the command.
+
+For detail on the various entries can be found in other Tutorial pages:
+

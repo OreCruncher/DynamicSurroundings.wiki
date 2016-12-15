@@ -37,3 +37,4 @@ Steps to "hook in" an external configuration file:
 
 For detail on the various entries can be found in other Tutorial pages:
 
++ [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Biome-Configuration][Tutorial: Biome Configuration]]

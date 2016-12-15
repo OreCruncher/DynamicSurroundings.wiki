@@ -12,3 +12,5 @@ The following mods have "built-in" support for the versions listed.
 |Forestry|5.2.16.335 (ALPHA)|1.10.2-3.1.1.0BETA|Forestry is in ALPHA state!|
 |Tinker's Construct|1.10.2-2.6.1|1.10.2-3.1.1.0BETA||
 |Pam's Harvestcraft|1.9.4-1.10.2g|1.10.2-3.1.1.0BETA||
+
+You can create your own configuration files to provide support for other mods.  You can find information on how to do that starting with [[][Tutorial: Configuration Files]].

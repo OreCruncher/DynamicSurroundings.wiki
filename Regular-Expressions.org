@@ -1,4 +1,4 @@
-This information is intended to give you a quick leg up on understanding regular expressions used within the various configuration files found in Dynamic Surroundings.  It is by no means exhaustive and barely scratches the surface of what is possible.
+This information is intended to give you a quick leg up on understanding regular expressions used within the various configuration files found in Dynamic Surroundings.  It is by no means exhaustive and barely scratches the surface of what is possible with regular expressions.
 
 (OK, to be honest, I keep forgetting various details about regex and have this information here so I can refresh my memory.)
 

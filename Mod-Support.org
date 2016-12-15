@@ -3,6 +3,6 @@ Placeholder
 
 |Mod|Mod Version|Dynamic Surroundings Version|Comments|
 |---|-----------|----------------------------|--------|
-|Biomes O'Plenty||1.10.2-3.1.1.0BETA||
-|Forestry||1.10.2-3.1.1.0BETA||
-|Pam's Harvestcraft||1.10.2-3.1.1.0BETA||
+|Biomes O'Plenty|5.0.0.2109|1.10.2-3.1.1.0BETA||
+|Forestry|5.2.16.335 (ALPHA)|1.10.2-3.1.1.0BETA||
+|Pam's Harvestcraft|1.9.4-1.10.2g|1.10.2-3.1.1.0BETA||

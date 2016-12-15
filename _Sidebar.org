@@ -4,6 +4,7 @@
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Speech-Bubbles][Speech Bubbles]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Compatibility][Compatibility]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Mod-Support][Mod Support]]
++ [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Sounds-in-the-Mod][Sounds in the Mod]]
 
 *Commands*
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Commands][/ds]]

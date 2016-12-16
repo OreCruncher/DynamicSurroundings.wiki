@@ -1,6 +1,6 @@
 If you want to help out and contribute to Dynamic Surroundings here are some things what would help:
 
 + *Translations*  If you know different languages and can help translate send a pull request and I can merge.
-+ *Mod support*  There are a number of mods out there, more than I can reasonably get to.  If you come up with a Dynamic Surroundings configuration for a mod I will be more than happy to take a look at it and include within the mod itself.
++ *Mod support*  There are a number of mods out there, more than I can reasonably get to.  If you come up with a [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Configuration-Files][Dynamic Surroundings configuration]] for a mod I will be more than happy to take a look at it and include within the mod itself.
 + *Sound Clips*  I am not an expert when it comes to sound, and I will admit that I have a "tin ear" when it comes to it.  (I have tinnitus and it makes things interesting.)  If you have a better sound for what currently is in the mod I will be more than happy to take a listen.  Let me know if it is public domain, Creative Commons, or if it is a clip you developed and what your license terms are.
 + *Bug Reports*  I am interested in any bug you encounter.

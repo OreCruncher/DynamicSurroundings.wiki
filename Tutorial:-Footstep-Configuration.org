@@ -46,7 +46,7 @@ A more complicated example is that of "minecraft:double_plant":
 
 The first thing to note is that the block specifications have either a "+messy" or "+foliage" added to the entry.  These are called substrates.
 
-+ *messy* This is the acoustic that is played when a player moves **through** a block like reeds.
++ *messy* This is the acoustic that is played when a player moves /through/ a block like reeds.
 + *foliage*  This is the acoustic that is played when Dynamic Surroundings checks for foliage above the block the player is standing on.  Typically this acoustic is played in addition to the acoustics of the block beneath the player.
 
 Other possible substrates are:

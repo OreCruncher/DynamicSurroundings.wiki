@@ -44,7 +44,7 @@ A more complicated example is that of "minecraft:double_plant":
 	"minecraft:double_plant^15+foliage":"brush",
 #+END_EXAMPLE
 
-The first thing to note is that the block specifications have either a "+messy" or "+foliage" added to the entry.  These are called substrates:
+The first thing to note is that the block specifications have either a "+messy" or "+foliage" added to the entry.  These are called substrates.
 
 + *messy* (insert text)
 + *foliage* (insert text)

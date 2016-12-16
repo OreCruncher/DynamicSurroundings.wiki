@@ -1,3 +1,17 @@
 This tutorial assumes that you have already created a Json configuration file.  If you haven't please read [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-External-Configuration-Files][Tutorial: External Configuration Files]].
 
-Placeholder
+Forge mappings is a way to apply an acoustic to all blocks that are contained in a specified Forge Ore Dictionary group.  Here is an example from the internal mcp.json configuration file:
+
+#+BEGIN_EXAMPLE
+	"forgeMappings":[
+		{
+			"accousticProfile":"ore",
+			"dictionaryEntries":[
+				"oreIron",
+				"oreGold",
+				"oreCopper",
+				"oreTin",
+				"oreSilver",
+#+END_EXAMPLE
+
+This example shows that members of "oreIron", "oreGold", etc. are given the acoustic "ore".

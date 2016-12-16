@@ -46,10 +46,10 @@ A more complicated example is that of "minecraft:double_plant":
 
 The first thing to note is that the block specifications have either a "+messy" or "+foliage" added to the entry.  These are called substrates.
 
-+ *messy* (insert text)
-+ *foliage* (insert text)
++ *messy* This is the acoustic that is played when a player moves **through** a block like reeds.
++ *foliage*  This is the acoustic that is played when Dynamic Surroundings checks for foliage above the block the player is standing on.  Typically this acoustic is played in addition to the acoustics of the block beneath the player.
 
 Other possible substrates are:
 
-+ *carpet* (insert text)
-+ *bigger* (insert text)
++ *carpet* This acoustic is for when Dynamic Surroundings does a carpet check.  Obviously carpets fall into this category, but other things that use this acoustic style are pressure plates and slow layers.
++ *bigger* This acoustic is special to things like fences.  The bounding box of a fence extends a half block above thus it is considered "bigger".

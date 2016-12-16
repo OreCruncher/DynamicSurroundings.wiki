@@ -53,3 +53,12 @@ Other possible substrates are:
 
 + *carpet* This acoustic is for when Dynamic Surroundings does a carpet check.  Obviously carpets fall into this category, but other things that use this acoustic style are pressure plates and slow layers.
 + *bigger* This acoustic is special to things like fences.  The bounding box of a fence extends a half block above thus it is considered "bigger".
+
+It is worth pointing out that multiple acoustics can be combined for a block.  For example, this is what the Minecraft standing banner looks like:
+
+#+BEGIN_EXAMPLE
+    "minecraft:standing_banner":"rug,straw,squeakywood",
+    "minecraft:standing_banner+foliage":"rug,straw,squeakywood",
+#+END_EXAMPLE
+
+The standing banner, both from a block perspective and a foliage perspective, will play three acoustics when triggered: rug, straw, and squeakywood.  Combining acoustics is a good way to get a different sound.

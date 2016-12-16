@@ -1,3 +1,50 @@
 This tutorial assumes that you have already created a Json configuration file.  If you haven't please read [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-External-Configuration-Files][Tutorial: External Configuration Files]].
 
-Placeholder
+The "footsteps" entry in the configuration file is used to specify what sounds to play when a player is walking on or through a block.
+
+#+BEGIN_EXAMPLE
+    "footsteps":{
+	"minecraft:barrier":"NOT_EMITTER",
+	"minecraft:air":"NOT_EMITTER",
+	"minecraft:stone":"stone",
+	"minecraft:grass":"grass",
+	"minecraft:grass_path":"grass"
+    }
+#+END_EXAMPLE
+
+The list is comprised of value pairs.  The value on the right is the acoustic profile to apply to the block that is specified on the left side.  Above, "minecraft:air" is not an emitter so it is set to "NOT_EMITTER".  The block "minecraft:stone" is set to have the acoustic profile of "stone".
+
+In the above example the block specification would apply to a block that is a singleton (i.e. "minecraft:barrier" has no variants), or if the block had variants it would apply to *all* variants of that block.  If you wanted to specify and acoustic for a specific variant you need to have an entry for it.  For example:
+
+#+BEGIN_EXAMPLE
+    "minecraft:sponge^0":"organic_dry",
+    "minecraft:sponge^1":"mud",
+#+END_EXAMPLE
+
+The sponge has two variants - one that is dry, and one that has absorbed water.  The dry version will have the acoustic of "organic_dry", and the wet one will have the acoustic of "mud".  Note that the variant is specified after the carat "^".
+
+A more complicated example is that of "minecraft:double_plant":
+
+#+BEGIN_EXAMPLE
+	"minecraft:double_plant":"NOT_EMITTER",
+	"minecraft:double_plant+messy":"MESSY_GROUND",
+	"minecraft:double_plant^0+foliage":"brush",
+	"minecraft:double_plant^1+foliage":"brush_straw_transition",
+	"minecraft:double_plant^2+foliage":"brush",
+	"minecraft:double_plant^3+foliage":"brush_straw_transition",
+	"minecraft:double_plant^4+foliage":"brush_straw_transition",
+	"minecraft:double_plant^5+foliage":"brush_straw_transition",
+	"minecraft:double_plant^8+foliage":"brush",
+	"minecraft:double_plant^9+foliage":"brush",
+	"minecraft:double_plant^10+foliage":"brush",
+	"minecraft:double_plant^11+foliage":"brush",
+	"minecraft:double_plant^12+foliage":"brush",
+	"minecraft:double_plant^13+foliage":"brush",
+	"minecraft:double_plant^14+foliage":"brush",
+	"minecraft:double_plant^15+foliage":"brush",
+#+END_EXAMPLE
+
+The first thing to note is that the block specifications have either a "+messy" or "+foliage" added to the entry.  This means:
+
++ *messy* (insert text)
++ *foliage* (insert text)

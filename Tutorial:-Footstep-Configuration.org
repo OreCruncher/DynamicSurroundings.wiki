@@ -14,7 +14,7 @@ The "footsteps" entry in the configuration file is used to specify what sounds t
 
 The list is comprised of value pairs.  The value on the right is the [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Acoustic-Profiles][acoustic profile]] to apply to the block that is specified on the left side.  Above, "minecraft:air" is not an emitter so it is set to "NOT_EMITTER".  The block "minecraft:stone" is set to have the acoustic profile of "stone".
 
-In the above example the block specification would apply to a block that is a singleton (i.e. "minecraft:barrier" has no variants), or if the block had variants it would apply to *all* variants of that block.  If you wanted to specify and acoustic for a specific variant you need to have an entry for it.  For example:
+In the above example the block specification would apply to a block that is a singleton (i.e. "minecraft:barrier" has no variants), or if the block had variants it would apply to *all* variants of that block.  If you wanted to specify an acoustic for a specific variant you need to have an entry for it.  For example:
 
 #+BEGIN_EXAMPLE
     "minecraft:sponge^0":"organic_dry",
@@ -51,7 +51,7 @@ The first thing to note is that the block specifications have either a "+messy" 
 
 Other possible substrates are:
 
-+ *carpet* This acoustic is for when Dynamic Surroundings does a carpet check.  Obviously carpets fall into this category, but other things that use this acoustic style are pressure plates and slow layers.
++ *carpet* This acoustic is for when Dynamic Surroundings does a carpet check.  Obviously carpets fall into this category, but other things that use this acoustic style are pressure plates and snow layers.
 + *bigger* This acoustic is special to things like fences.  The bounding box of a fence extends a half block above thus it is considered "bigger".
 
 It is worth pointing out that multiple acoustics can be combined for a block.  For example, this is what the Minecraft standing banner looks like:

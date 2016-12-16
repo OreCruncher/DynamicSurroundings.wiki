@@ -1,6 +1,8 @@
 It is assumed that you are familiar with Json.  If you wish to learn some internet searching on "json tutorials" will give a wealth of information.
 
 It is also assumed that you have some familiarity with [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Regular-Expressions][Java regex notation]].  Regular expressions are used by the configuration system to match up configuration entries with biomes and to select with effects to play based on player environmental conditions.
+
+Feel free to experiment with the configuration.  You can't break anything and it is pretty easy to try new and different acoustic combinations.
 --------
 Dynamic Surroundings will load configurations from three general locations:
 

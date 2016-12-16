@@ -48,3 +48,8 @@ The first thing to note is that the block specifications have either a "+messy" 
 
 + *messy* (insert text)
 + *foliage* (insert text)
+
+Other modifiers are:
+
++ *carpet* (insert text)
++ *bigger* (insert text)

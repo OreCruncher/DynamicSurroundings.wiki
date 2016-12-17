@@ -12,5 +12,7 @@ The following mods have "built-in" support for the versions listed.
 |Forestry|5.2.16.335 (ALPHA)|1.10.2-3.1.1.0BETA|Forestry is in ALPHA state!|
 |Tinker's Construct|1.10.2-2.6.1|1.10.2-3.1.1.0BETA||
 |Pam's Harvestcraft|1.9.4-1.10.2g|1.10.2-3.1.1.0BETA||
+|Natura|1.10.2-4.0.0.92|1.10.3.1.2.0BETA||
+|Agricraft|2.0.0-i0.3.0-a3|1.10.3.1.2.0BETA|Agricraft is in ALPHA state!|
 
 You can create your own configuration files to provide support for other mods.  You can find information on how to do that starting with [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Configuration-Files][Tutorial: Configuration Files]].

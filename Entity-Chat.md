@@ -1,1 +1,1 @@
-Placeholder
+[[https://raw.githubusercontent.com/OreCruncher/DynamicSurroundings/master/docs/images/entitychat.png]]

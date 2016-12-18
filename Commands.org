@@ -8,8 +8,8 @@ Reloads the Dynamic Surroundings configuration files.  This is handy when workin
 Displays the dimension configuration information for the dimension the player is currently in.
 ***** =/ds reset=
 Resets Minecraft's current rain and storm settings by turning them off.  The effect is as if all the players slept and a new day comes.
-***** =/ds status <rain|thunder>=
-Displays the current operational status of either rain or thunder storms for the dimension.
+***** =/ds status <rain|thunder|aurora>=
+Displays the current operational status of either rain, thunder storms, or auroras for the dimension.
 ***** =/ds settime <rain|thunder> 0.0 - 1000.0=
 Sets the trigger time for rain or thunder to the specified number of minutes.  If it is currently not raining this will be the time it starts; if it is raining this will be the time it stops.  Ditto for thunder.
 ***** =/ds setstr rain 0-100=

@@ -9,7 +9,7 @@ Dynamic Surroundings uses the celestial angle of the Minecraft sun to determine 
 The brightness of an aurora is affected by the amount of light given off by the Moon.  When the moon is full the aurora will not show, and when it is a new moon an aurora will be at it's brightest.  StellarSky alters the behavior of Minecraft's moon as well as it's brightness using some voodoo stellar mechanics.  As a result StellarSky's moon behavior will influence how Dynamic Surroundings auroras render.
 
 ****** Shaders
-Shaders can sometimes interfere with Dynamic Surroundings weather rendering.  In a lot of cases you cannot see the renderings, or they don't get rendered at all.  It would depend on which shader pack you use.
+Shaders can sometimes interfere with Dynamic Surroundings weather and effect rendering.  In a lot of cases you cannot see the renderings, or they don't get rendered at all.  It would depend on which shader pack you use.
 
 At the time of this writing Dynamic Surroundings works "out of the box" with OptiFine.  So if you want the benefits of OptiFine without a shader pack you are good to go.  If you do use a shader pack you will more than likely experience the following:
 

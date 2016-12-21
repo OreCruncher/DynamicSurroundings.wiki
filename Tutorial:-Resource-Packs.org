@@ -1,0 +1,15 @@
+This tutorial assumes the following:
+
++ You know how to create a Resource Pack.
++ You are familiar with how to create a Dynamic Surroundings configuration file.
+
+Adding a configuration script to your Resource Pack is pretty straight forward:
+
+1. Create a path in your pack =/assets/dsurround/=.
+2. Create a file =configure.json=.
+3. Edit =configure.json= with the settings you need.
+4. Package your Resource Pack and ship!
+5. *Profit!*
+
+****Limitations****
++ Only configured resource packs are scanned when the client starts up. If you change the resource pack on the fly you will need to reload the Minecraft client to pick up any scripts.  Of course if there aren't any scripts in the Resource Pack it's a don't care.

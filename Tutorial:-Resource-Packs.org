@@ -11,5 +11,5 @@ Adding a configuration script to your Resource Pack is pretty straight forward:
 4. Package your Resource Pack and ship!
 5. *Profit!*
 
-****Limitations****
+**** Limitations ****
 + Only configured resource packs are scanned when the client starts up. If you change the resource pack on the fly you will need to reload the Minecraft client to pick up any scripts.  Of course if there aren't any scripts in the Resource Pack it's a don't care.

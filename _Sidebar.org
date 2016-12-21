@@ -20,4 +20,4 @@
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Dimension-Configuration][Tutorial: Dimension Configuration]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Footstep-Configuration][Tutorial: Footstep Configuration]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Forge-Mappings][Tutorial: Forge Mappings]]
-+ [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Resource-Packs][Tutorail: Resource Packs]]
++ [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Resource-Packs][Tutorial: Resource Packs]]

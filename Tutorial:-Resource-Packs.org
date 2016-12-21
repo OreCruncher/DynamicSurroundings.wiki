@@ -6,7 +6,7 @@ This tutorial assumes the following:
 Adding a configuration script to your Resource Pack is pretty straight forward:
 
 1. Create a path in your pack =/assets/dsurround/=.
-2. Create a file =configure.json=.
+2. Create a file =configure.json= in that path.
 3. Edit =configure.json= with the settings you need.
 4. Package your Resource Pack and ship!
 5. *Profit!*

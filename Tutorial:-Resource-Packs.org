@@ -7,7 +7,7 @@ Configuration files are loaded and applied in a very specific order.  Keep this 
 
 1. Built-in configuration files for each mod is applied in load order.
 2. Resource Pack configuration files are then applied.  These configurations can override the configurations in step #1.
-3. External configuration files are applied in the order specified in the dsurround.cfg file.  These conifigurations can override the configurations in step #1 and #2.
+3. External configuration files are applied in the order specified in the =dsurround.cfg= file.  These conifigurations can override the configurations in step #1 and #2.
 
 Adding a configuration script to your Resource Pack is pretty straight forward:
 

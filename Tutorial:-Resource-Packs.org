@@ -1,7 +1,7 @@
 This tutorial assumes the following:
 
 + You know how to create a Resource Pack.
-+ You are familiar with how to create a Dynamic Surroundings configuration file.
++ You are familiar with how to create a [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Configuration-Files][Dynamic Surroundings configuration file].
 
 Adding a configuration script to your Resource Pack is pretty straight forward:
 

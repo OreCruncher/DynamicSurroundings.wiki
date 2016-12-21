@@ -1,7 +1,7 @@
 This tutorial assumes the following:
 
 + You know how to create a Resource Pack.
-+ You are familiar with how to create a [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Configuration-Files][Dynamic Surroundings configuration file].
++ You are familiar with how to create a [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Configuration-Files][Dynamic Surroundings configuration file]].
 
 Configuration files are loaded and applied in a very specific order.  Keep this in mind when building/testing your Resource Pack.
 

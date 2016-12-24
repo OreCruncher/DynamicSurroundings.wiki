@@ -15,7 +15,7 @@ Emojis are particles that orbit an entities head.  The emoji that is displayed i
 |[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_sad.png]]|Sad|Currently unused.|
 |[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_sick.png]]|Sick|The entity is less than half health or has negative potion effects.|
 |[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_trade.png]]|Trade|Orbits a villagers head when doing a trade.|
-|[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_watch.png]]|Contemplate|The entity is looking at something.|
+|[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_watch.png]]|Watch|The entity is looking at something.|
 |[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_work.png]]|Work|Currently not used.|
 
 **** Notes

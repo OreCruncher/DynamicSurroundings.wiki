@@ -8,7 +8,7 @@ Emojis are particles that orbit an entities head.  The emoji that is displayed i
 |-----+----+-----------|
 |[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_angry.png]]|Angry|The entity is angry.  Typically seen when creepers are exploding.|
 |[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_attack.png]]|Attack|When an entity has a target and is attacking.|
-|[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_eat.png]]|Eat|Shown when a mob is eatting, such as sheep cropping grass.|
+|[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_eat.png]]|Eat|Shown when a mob is eating, such as sheep cropping grass.|
 |[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_farm.png]]|Farm|When a villager harvests/plants crops.|
 |[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_happy.png]]|Happy|When a mob is happy, such as being tempted with food, or a child villager is playing.|
 |[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_flee.png]]|Flee|When an entity runs away, like villagers from zombies or skeletons from wolves.|

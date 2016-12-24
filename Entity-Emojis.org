@@ -19,4 +19,5 @@ Emojis are particles that orbit an entities head.  The emoji that is displayed i
 
 **** Notes
 
-Emojis will not always show.  Simple actions, like moving from point A to B, opening a door, etc. are ignored.
++Emojis will not always show.  Simple actions, like moving from point A to B, opening a door, etc. are ignored.
++The basis of emoji determination are the AI tasks that the entity is currently executing.  A mod may add custom AI tasks that Dynamic Surroundings will not recognize.

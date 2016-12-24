@@ -12,7 +12,7 @@ Emojis are particles that orbit an entities head.  The emoji that is displayed i
 |[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_eat.png]]|Eat|Shown when a mob is eatting, such as s sheep cropping grass.|
 |[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_farm.png]]|Farm|When a villager harvests/plants crops.|
 |[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_happy.png]]|Happy|When a mob is happy, such as mating, or a child villager is playing.|
-|[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_panic.png]]|Panic|When an entity runs away, like villagers from creepers or skeletons from wolves.|
+|[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_panic.png]]|Panic|When an entity runs away, like villagers from zombies or skeletons from wolves.|
 |[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_sad.png]]|Sad|An entity is considered sad when they have less than half health or have a negative potion effect.|
 |[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_trade.png]]|Trade|Orbits a villagers head when doing a trade.|
 |[[https://github.com/OreCruncher/DynamicSurroundings/raw/master/src/main/resources/assets/dsurround/textures/particles/emoji_work.png]]|Work|Currently not used.|

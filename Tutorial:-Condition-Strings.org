@@ -8,6 +8,10 @@ Starting with 3.1.3.0BETA the condition string can be in the form a logical equa
 
 Since Dynamic Surroundings can do either regular expressions or logical equation the way it determines which to use is based on the starting characters in the string.  If the string starts with "(?i)" it will consider it a regular expression.  Otherwise, it will treat the string as a logical equation to be executed.
 
+There are no boolean types in the language.  TRUE and FALSE are based the classic C approach: 0 means FALSE, and TRUE is not FALSE.  An expression like "10 * FALSE" will evaluate to "0".
+
+The expression must generate a TRUE or FALSE result.  Any other result will cause an error.
+
 ***** Built-In Operators
 |Operator|Name|Example|
 |--------+----+-----------|
@@ -88,3 +92,6 @@ Since Dynamic Surroundings can do either regular expressions or logical equation
 |player.luck|The player's luck|
 |player.food.saturation|The player's current food saturation level|
 |player.food.level|The player's current food level (i.e. number of hams)|
+
+-------
+*** Examples

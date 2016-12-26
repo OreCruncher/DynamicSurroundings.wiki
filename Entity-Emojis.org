@@ -22,4 +22,5 @@ Emojis are particles that orbit an entities head.  The emoji that is displayed i
 **** Notes
 
 + Emojis will not always show.  Simple actions, like moving from point A to B, opening a door, etc. are ignored.
-+ The basis of emoji determination are the AI tasks that the entity is currently executing.  A mod may add custom AI tasks that Dynamic Surroundings will not recognize.
++ The basis of emoji determination are the AI tasks that the entity is currently executing as well as some state information.  A mod may add custom AI tasks that Dynamic Surroundings will not recognize.
++ Only a single emoji will be displayed.  If it is possible for multiple emojis to be displayed, such as when an entity is under negative potion effects as well as attacking, Dynamic Surroundings will prioritize and pick the highest.  In the example, of attacking and negative effects, attacking would be picked.

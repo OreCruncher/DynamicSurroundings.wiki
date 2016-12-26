@@ -100,7 +100,9 @@ player.health <= 8
 #+END_SRC
 This is essentially "player.isHurt" based on a default configuration.  This is fragile, howevever, because a modpack author cannot tune the threshold.
 
-=player.biome \=\= "Plains"=
+#+BEGIN_SRC
+player.biome \=\= "Plains"
+#+END_SRC
 Returns TRUE if the player's current biome name is "Plains".
 
 =MATCH("(?i)(.*plains.*)",player.biome)=

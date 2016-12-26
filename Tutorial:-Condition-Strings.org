@@ -95,7 +95,9 @@ The expression must generate a TRUE or FALSE result.  Any other result will caus
 
 -------
 *** Examples
-#+BEGIN_SRC player.health <= 8 #+END_SRC
+#+BEGIN_SRC
+player.health <= 8
+#+END_SRC
 This is essentially "player.isHurt" based on a default configuration.  This is fragile, howevever, because a modpack author cannot tune the threshold.
 
 =player.biome \=\= "Plains"=

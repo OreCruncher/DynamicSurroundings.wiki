@@ -27,6 +27,7 @@ Since Dynamic Surroundings can do either regular expressions or logical equation
 |!=|Not Equal|9 != 10|
 |<>|Not Equal|9 <> 10|
 
+***** Built-in Functions
 |Function|Description|
 |--------+-----------|
 |MATCH(regex, input)|Performs a regular expression match|
@@ -41,6 +42,7 @@ Since Dynamic Surroundings can do either regular expressions or logical equation
 |SQRT(exp)|Calculates the square root of an expression|
 |CLAMP(exp,min,max)|Ensures that an expression is within the specified bounds|
 
+***** Built-in Variables
 |Variables|Description|
 |---------+-----------|
 |TRUE|Value of logical true|

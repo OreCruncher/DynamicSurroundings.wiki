@@ -47,44 +47,44 @@ Since Dynamic Surroundings can do either regular expressions or logical equation
 |---------+-----------|
 |TRUE|Value of logical true|
 |FALSE|Value of logical false|
-|isRaining||
-|isNotRaining||
-|isDay||
-|isNight||
-|isSunrise||
-|isSunset||
-|player.isHurt||
-|player.isHungry||
-|player.isBurning||
-|player.isSuffocating||
-|player.isFlying||
-|player.isSprinting||
-|player.isInLava||
-|player.isInvisible||
-|player.isBlind||
-|player.isInWater||
-|player.isRiding||
-|player.isOnGround||
-|player.isMoving||
-|player.isInside||
-|player.isUnderground||
-|player.isInSpace||
-|player.isInClouds||
-|player.isFreezing||
-|player.isCold||
-|player.isWarm||
-|player.dimension||
-|player.dimensionName||
-|player.Y||
-|player.biome||
-|player.health||
-|player.maxHealth||
-|player.luck||
-|player.food.saturation||
-|player.food.level||
-|isFoggy||
-|isHumid||
-|isDry||
-|isAuroraVisible||
-|moonPhaseFactor||
-|hasSky||
+|isRaining|If it is currently raining|
+|isNotRaining|Inverse of isRaining; same as NOT(isRaining)|
+|isDay|It is currently daylight|
+|isNight|Inverse of isDay; same as NOT(isDay)|
+|isSunrise|It is currently sunrise|
+|isSunset|It is currently sunset|
+|isFoggy|There is some sort of fog effect being applied|
+|isHumid|The player biome has high rainfall|
+|isDry|The player biome has no rainfall|
+|isAuroraVisible|The player dimension can display auroras|
+|moonPhaseFactor|The current phase of the moon|
+|hasSky|The player dimension has a sky|
+|player.isHurt|Indicates if the players health is below the configured threshold|
+|player.isHungry|Indicates if the player's food level is below the configured threshold|
+|player.isBurning|The player is on fire|
+|player.isSuffocating|The player is out of air|
+|player.isFlying|The player is flying|
+|player.isSprinting|The player is sprinting|
+|player.isInLava|The player is currently swimming in lava|
+|player.isInvisible|The player is invisible|
+|player.isBlind|The player is affected by the Blindness potion effect|
+|player.isInWater|The player is currently swimming in water|
+|player.isRiding|The player is mounted on a mob such as a horse or pig|
+|player.isOnGround|The player is standing on the ground|
+|player.isMoving|The player is moving|
+|player.isInside|The player is considered inside a structure|
+|player.isUnderground|The player is considered underground|
+|player.isInSpace|The player is considered at a very high Y level|
+|player.isInClouds|The player is around the dimension cloud height|
+|player.isFreezing|The temperature at the player location is very low|
+|player.isCold|The climate of the player biome is considered COLD|
+|player.isWarm|The climate of the player biome is considered WARM|
+|player.dimension|The dimension id of the dimension the player is in|
+|player.dimensionName|The name of the dimension the player is in|
+|player.Y|The players current elevation|
+|player.biome|The players current biome (e.g. "Plains")|
+|player.health|The player's current health level|
+|player.maxHealth|The player's max health|
+|player.luck|The player's luck|
+|player.food.saturation|The player's current food saturation level|
+|player.food.level|The player's current food level (i.e. number of hams)|

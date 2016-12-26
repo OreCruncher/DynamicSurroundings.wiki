@@ -98,7 +98,7 @@ The expression must generate a TRUE or FALSE result.  Any other result will caus
 =player.health <= 8=
 This is essentially "player.isHurt" based on a default configuration.  This is fragile, howevever, because a modpack author cannot tune the threshold.
 
-=player.biome == "Plains"=
+=player.biome \=\= "Plains"=
 Returns TRUE if the player's current biome name is "Plains".
 
 =MATCH("(?i)(.*plains.*)",player.biome)=

@@ -41,8 +41,8 @@ The expression must generate a TRUE or FALSE result.  Any other result will caus
 |MIN(exp1,exp2,...)|Determines the min value from a selection of expressions|
 |ABS(exp)|Determines the absolute value of an expression|
 |ROUND(exp)|Rounds a number to the closest integer value|
-|FLOOR(exp)||
-|CEILING(exp)||
+|FLOOR(exp)|Returns the largest integer less than or equal to exp.|
+|CEILING(exp)|Returns the smallest integer greater than or equal to exp.|
 |SQRT(exp)|Calculates the square root of an expression|
 |CLAMP(exp,min,max)|Ensures that an expression is within the specified bounds|
 

@@ -17,4 +17,4 @@ Since Dynamic Surroundings can do either regular expressions or logical equation
 |/|Divide|9 / 4|
 |%|Modulus|8 % 4|
 |&&|Logical And|isNotRaining && isDay|
-|\vert\vert|Logical Or|player.isWarm \vert\vert player.isCold|
+|\vert{}\vert|Logical Or|player.isWarm \vert\vert player.isCold|

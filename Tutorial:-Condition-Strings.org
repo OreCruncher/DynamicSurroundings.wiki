@@ -17,4 +17,31 @@ Since Dynamic Surroundings can do either regular expressions or logical equation
 |/|Divide|9 / 4|
 |%|Modulus|8 % 4|
 |&&|Logical And|isNotRaining && isDay|
-|\vert{}\vert|Logical Or|player.isWarm \vert\vert player.isCold|
+|\vert{}\vert|Logical Or|player.isWarm \vert{}\vert player.isCold|
+|>|Greater Than|9 > 8|
+|>=|Greater Than Equal|10 >= 11|
+|<|Less Than|8 < 9|
+|<=|Less Than Equal|6 <= 6|
+|=|Equal|8 = 9|
+|==|Equivalent|"this" == "that"|
+|!=|Not Equal|9 != 10|
+|<>|Not Equal|9 <> 10|
+
+|Function|Description|
+|--------+-----------|
+|MATCH(regex, input)|Performs a regular expression match|
+|NOT(expression)|Performs a logical not on an expression|
+|IF(condition, trueExp, falseExp)|Performs one of two evaluations based on a condition|
+|MAX(exp1,exp2,...)|Determines the max value from a selection of expressions|
+|MIN(exp1,exp2,...)|Determines the min value from a selection of expressions|
+|ABS(exp)|Determines the absolute value of an expression|
+|ROUND(exp)|Rounds a number to the closest integer value|
+|FLOOR(exp)||
+|CEILING(exp)||
+|SQRT(exp)|Calculates the square root of an expression|
+|CLAMP(exp,min,max)|Ensures that an expression is within the specified bounds|
+
+|Variables|Description|
+|---------+-----------|
+|TRUE|Value of logical true|
+|FALSE|Value of logical false|

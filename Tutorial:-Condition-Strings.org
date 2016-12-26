@@ -114,3 +114,28 @@ Uses a regular expression to evaluate the player' current biome name.  If the na
 IF(player.dimension == 0, player.isHurt, player.health <= 16)
 #+END_SRC
 If the player is currently in Overworld (dimension 0) it will return whether the player is hurt or not.  If it is not Overworld then it will return whether the player's current health is less than or equal to 16.
+
+------
+*** Notes
+
++ If you use strings in an expression you will need to escape them in the configuration file:
+
+#+BEGIN_EXAMPLE
+{
+    "biomeName":"(?i)(.*taiga.*|.*snow.*forest.*)",
+    "sounds":[
+	{
+		"sound":"dsurround:owl",
+		"conditions":"player.dimensionName == \"Overworld\" && isNotRaining && isNight",
+		"soundType":"spot",
+		"volume":0.3
+	},
+	{
+		"sound":"dsurround:wolf",
+		"conditions":"isNotRaining && isNight",
+		"soundType":"spot",
+		"volume":0.3
+	}
+    ]
+}
+#+END_EXAMPLE

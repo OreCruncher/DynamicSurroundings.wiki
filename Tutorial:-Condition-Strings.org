@@ -63,6 +63,7 @@ The expression must generate a TRUE or FALSE result.  Any other result will caus
 |isAuroraVisible|The player dimension can display auroras|
 |moonPhaseFactor|The current phase of the moon|
 |hasSky|The player dimension has a sky|
+|season|Current season if supported.  Possible values are "none", "spring", "summer", "autumn", and "winter".|
 |player.isHurt|Indicates if the players health is below the configured threshold|
 |player.isHungry|Indicates if the player's food level is below the configured threshold|
 |player.isBurning|The player is on fire|

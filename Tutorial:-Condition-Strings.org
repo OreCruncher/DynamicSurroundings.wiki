@@ -118,7 +118,7 @@ If the player is currently in Overworld (dimension 0) it will return whether the
 ------
 *** Notes
 
-+ If you use strings in an expression you will need to escape them in the configuration file:
++ If you use strings in an expression you will need to escape them in the configuration file.  The example below has "Overworld" escaped:
 
 #+BEGIN_EXAMPLE
 {
@@ -130,12 +130,5 @@ If the player is currently in Overworld (dimension 0) it will return whether the
 		"soundType":"spot",
 		"volume":0.3
 	},
-	{
-		"sound":"dsurround:wolf",
-		"conditions":"isNotRaining && isNight",
-		"soundType":"spot",
-		"volume":0.3
-	}
-    ]
-}
+	
 #+END_EXAMPLE

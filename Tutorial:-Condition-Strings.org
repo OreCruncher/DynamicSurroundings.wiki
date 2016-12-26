@@ -35,7 +35,7 @@ The expression must generate a TRUE or FALSE result.  Any other result will caus
 |Function|Description|
 |--------+-----------|
 |MATCH(regex, input)|Performs a regular expression match|
-|NOT(expression)|Performs a logical not on an expression|
+|NOT(expression)|Performs a logical not on an expression.  A value of 0 becomes 1, and a value of non-zero becomes 0.|
 |IF(condition, trueExp, falseExp)|Performs one of two evaluations based on a condition|
 |MAX(exp1,exp2,...)|Determines the max value from a selection of expressions|
 |MIN(exp1,exp2,...)|Determines the min value from a selection of expressions|
@@ -49,8 +49,8 @@ The expression must generate a TRUE or FALSE result.  Any other result will caus
 ***** Built-in Variables
 |Variables|Description|
 |---------+-----------|
-|TRUE|Value of logical true|
-|FALSE|Value of logical false|
+|TRUE|Indicates true.  Has a value of 1.|
+|FALSE|Indicates false.  Has a value of 0.|
 |isRaining|If it is currently raining|
 |isNotRaining|Inverse of isRaining; same as NOT(isRaining)|
 |isDay|It is currently daylight|

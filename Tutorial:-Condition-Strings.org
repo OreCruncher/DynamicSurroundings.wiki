@@ -129,7 +129,7 @@ Returns TRUE if the player dimension is either Overworld or Nether.
 ------
 *** Notes
 
-+ Strings are denoted in a script by using the apostrophe ='=.  This is to minimize errors introduced in the Json config because of escaping.  Example of the word 'Overworld' below:
++ Strings are denoted in a script by using the apostrophe '.  This is to minimize errors introduced in the Json config because of escaping.  Example of the word 'Overworld' below:
 
 #+BEGIN_EXAMPLE
 {

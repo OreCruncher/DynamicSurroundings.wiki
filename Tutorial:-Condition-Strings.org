@@ -91,6 +91,7 @@ The expression must generate a TRUE or FALSE result.  Any other result will caus
 |player.luck|The player's luck|
 |player.food.saturation|The player's current food saturation level|
 |player.food.level|The player's current food level (i.e. number of hams)|
+|biome.temperature|Similar to player.temperature, but it is the temperature of the current player biome|
 
 -------
 *** Examples
@@ -131,3 +132,5 @@ If the player is currently in Overworld (dimension 0) it will return whether the
 	},
 	
 #+END_EXAMPLE
+
++ In a lot of cases 'player.temperature' and 'biome.temperature' will be the same.  However, other mods can change dynamics of what the player experiences and what actually exists in the biome.  A good example is the mod Tough As Nails.  My recommendation is to use 'player.temperature' when dealing with PLAYER biome effects, and 'biome.temperature' for things attached to Biomes.

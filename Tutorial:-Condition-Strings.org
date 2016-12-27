@@ -45,6 +45,7 @@ The expression must generate a TRUE or FALSE result.  Any other result will caus
 |CEILING(exp)|Returns the smallest integer greater than or equal to exp.|
 |SQRT(exp)|Calculates the square root of an expression|
 |CLAMP(exp,min,max)|Ensures that an expression is within the specified bounds|
+|ONEOF(exp,v1,...)|Determines if the result of the expression matches any of the specified values|
 
 ***** Built-in Variables
 |Variables|Description|
@@ -114,6 +115,11 @@ Uses a regular expression to evaluate the player's current biome name.  If the n
 IF(player.dimension == 0, player.isHurt, player.health <= 16)
 #+END_SRC
 If the player is currently in Overworld (dimension 0) it will return whether the player is hurt or not.  If it is not Overworld then it will return whether the player's current health is less than or equal to 16.
+
+#+BEGIN_SRC
+ONEOF(biome.temperature,'icy','cold','mild')
+#+END_SRC
+Returns TRUE if the 'biome.temperature' is 'icy', 'cold', or 'mild'.  This is a more compact form of chaining a bunch of '==' expressions with '||'.
 
 ------
 *** Notes

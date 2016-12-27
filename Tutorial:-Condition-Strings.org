@@ -117,9 +117,14 @@ IF(player.dimension == 0, player.isHurt, player.health <= 16)
 If the player is currently in Overworld (dimension 0) it will return whether the player is hurt or not.  If it is not Overworld then it will return whether the player's current health is less than or equal to 16.
 
 #+BEGIN_SRC
-ONEOF(biome.temperature,'icy','cold','mild')
+ONEOF(biome.temperature, 'icy', 'cold', 'mild')
 #+END_SRC
 Returns TRUE if the 'biome.temperature' is 'icy', 'cold', or 'mild'.  This is a more compact form of chaining a bunch of '==' expressions with '||'.
+
+#+BEGIN_SRC
+ONEOF(player.dimension, 0, -1)
+#+END_SRC
+Returns TRUE if the player dimension is either Overworld or Nether.
 
 ------
 *** Notes

@@ -81,9 +81,7 @@ The expression must generate a TRUE or FALSE result.  Any other result will caus
 |player.isUnderground|The player is considered underground|
 |player.isInSpace|The player is considered at a very high Y level|
 |player.isInClouds|The player is around the dimension cloud height|
-|player.isFreezing|The temperature at the player location is very low|
-|player.isCold|The climate of the player biome is considered COLD|
-|player.isWarm|The climate of the player biome is considered WARM|
+|player.temperature|Current temperature the player is feeling: icy, cold, mild, warm, or hot|
 |player.dimension|The dimension id of the dimension the player is in|
 |player.dimensionName|The name of the dimension the player is in|
 |player.Y|The players current elevation|

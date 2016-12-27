@@ -107,7 +107,7 @@ Returns TRUE if the player's current biome name is 'Plains'.
 #+BEGIN_SRC
 MATCH('(?i)(.*plains.*)', player.biome)
 #+END_SRC
-Uses a regular expression to evaluate the player' current biome name.  If the name contains 'plains' regardless of case it will return TRUE.
+Uses a regular expression to evaluate the player's current biome name.  If the name contains 'plains' regardless of case it will return TRUE.
 
 #+BEGIN_SRC
 IF(player.dimension == 0, player.isHurt, player.health <= 16)

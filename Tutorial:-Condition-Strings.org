@@ -21,13 +21,13 @@ The expression must generate a TRUE or FALSE result.  Any other result will caus
 |/|Divide|9 / 4|
 |%|Modulus|8 % 4|
 |&&|Logical And|isNotRaining && isDay|
-|\vert{}\vert|Logical Or|player.isWarm \vert{}\vert player.isCold|
+|\vert{}\vert|Logical Or|player.temperature == 'icy' \vert{}\vert player.temperature == 'cold'|
 |>|Greater Than|9 > 8|
 |>=|Greater Than Equal|10 >= 11|
 |<|Less Than|8 < 9|
 |<=|Less Than Equal|6 <= 6|
 |=|Equal|8 = 9|
-|==|Equivalent|"this" == "that"|
+|==|Equivalent|'this' == 'that'|
 |!=|Not Equal|9 != 10|
 |<>|Not Equal|9 <> 10|
 
@@ -81,7 +81,7 @@ The expression must generate a TRUE or FALSE result.  Any other result will caus
 |player.isUnderground|The player is considered underground|
 |player.isInSpace|The player is considered at a very high Y level|
 |player.isInClouds|The player is around the dimension cloud height|
-|player.temperature|Current temperature the player is feeling: icy, cold, mild, warm, or hot|
+|player.temperature|Current temperature the player is feeling: 'icy', 'cold', 'mild', 'warm', or 'hot'|
 |player.dimension|The dimension id of the dimension the player is in|
 |player.dimensionName|The name of the dimension the player is in|
 |player.Y|The players current elevation|
@@ -100,14 +100,14 @@ player.health <= 8
 This is essentially "player.isHurt" based on a default configuration.  This is fragile, howevever, because a modpack author cannot tune the threshold.
 
 #+BEGIN_SRC
-player.biome == "Plains"
+player.biome == 'Plains'
 #+END_SRC
-Returns TRUE if the player's current biome name is "Plains".
+Returns TRUE if the player's current biome name is 'Plains'.
 
 #+BEGIN_SRC
-MATCH("(?i)(.*plains.*)", player.biome)
+MATCH('(?i)(.*plains.*)', player.biome)
 #+END_SRC
-Uses a regular expression to evaluate the player' current biome name.  If the name contains "plains" regardless of case it will return TRUE.
+Uses a regular expression to evaluate the player' current biome name.  If the name contains 'plains' regardless of case it will return TRUE.
 
 #+BEGIN_SRC
 IF(player.dimension == 0, player.isHurt, player.health <= 16)
@@ -117,7 +117,7 @@ If the player is currently in Overworld (dimension 0) it will return whether the
 ------
 *** Notes
 
-+ If you use strings in an expression you will need to escape them in the configuration file.  The example below has "Overworld" escaped:
++ Strings are denoted in a script by using the apostrophe ='=.  This is to minimize errors introduced in the Json config because of escaping.  Example of the word 'Overworld' below:
 
 #+BEGIN_EXAMPLE
 {
@@ -125,7 +125,7 @@ If the player is currently in Overworld (dimension 0) it will return whether the
     "sounds":[
 	{
 		"sound":"dsurround:owl",
-		"conditions":"player.dimensionName == \"Overworld\" && isNotRaining && isNight",
+		"conditions":"player.dimensionName == 'Overworld' && isNotRaining && isNight",
 		"soundType":"spot",
 		"volume":0.3
 	},

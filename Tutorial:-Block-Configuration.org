@@ -104,8 +104,7 @@ The sound configuration for blocks is similar to that of biomes.  There are some
 This value determines what sound to play.  It is in a ResourceString format.  As an example, "dsurround:crickets" tells Minecraft to play the sound "crickets" from the mod "dsurround".  This can be any valid sound reference, whether it is from Minecraft, Dynamic Surroundings, or another mod.  For example, if you want to play the Minecart movement sound you could use "minecraft:minecart.base", or want to use the Minecraft flame sound "minecraft:fire.fire".
 
 ****** Conditions
-Currently there are three conditions that could occur singly or in combination: "day", "night", and "raining".  The =conditions= regular expression operates on a string that is built with these tokens.  For example, if it is daytime and is raining the condition string the regex will operate on is "day raining".  If the sound =conditions= regex matches the condition string the sound will be selected for play.
-
+See [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Condition-Strings][Tutorial: Condition Strings]].
 ****** Volume
 Normally a sound will be played at a volume of 1.0F as a default.  Sometimes the supplied sound is too loud so specifying a lower volume would be appropriate.  You will have to experiment to find the right value for the sound you are playing.
 

@@ -58,9 +58,6 @@ The expression must generate a TRUE or FALSE result.  Any other result will caus
 |isNight|Inverse of isDay; same as NOT(isDay)|
 |isSunrise|It is currently sunrise|
 |isSunset|It is currently sunset|
-|isFoggy|There is some sort of fog effect being applied|
-|isHumid|The player biome has high rainfall|
-|isDry|The player biome has no rainfall|
 |isAuroraVisible|The player dimension can display auroras|
 |moonPhaseFactor|The current phase of the moon|
 |hasSky|The player dimension has a sky|
@@ -93,6 +90,9 @@ The expression must generate a TRUE or FALSE result.  Any other result will caus
 |player.food.saturation|The player's current food saturation level|
 |player.food.level|The player's current food level (i.e. number of hams)|
 |biome.temperature|Similar to player.temperature, but it is the temperature of the current player biome|
+|biome.isFoggy|There is some sort of fog effect being applied|
+|biome.isHumid|The player biome has high rainfall|
+|biome.isDry|The player biome has no rainfall|
 
 -------
 *** Examples

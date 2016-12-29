@@ -64,6 +64,7 @@ In order to define block options the first thing that needs to be done is to cre
 			"effects":[
 				{
 					"effect":"firefly",
+					"conditions":"isNotRaining && isNight && ONEOF(biome.temperature,'mild','warm') && NOT(biome.isDry)",
 					"chance":50
 				}
 				

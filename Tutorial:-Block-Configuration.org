@@ -7,6 +7,7 @@ The table below describes the various parameters that can be defined in the Json
 |Parameter|Value Type|Comment|
 |---------+----------+-------|
 |blocks|String List|The blocks for which the configuration options apply.|
+|conditions|String|[[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Condition-Strings][Conditions for the effect]].|
 |soundReset|Boolean|Clears existing sound configuration for the blocks.|
 |stepSoundRest|Boolean|Clears existing step sound configuration for the blocks.|
 |effectReset|Boolean|Clears existing effects for the blocks.|

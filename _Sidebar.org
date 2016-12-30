@@ -5,6 +5,7 @@
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Speech-Bubbles][Speech Bubbles]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Entity-Chat][Entity Chat]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Entity-Emojis][Entity Emojis]]
++ [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Water-Splash][Water Splash]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Compatibility][Compatibility]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Mod-Support][Mod Support]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Sounds-in-the-Mod][Sounds in the Mod]]

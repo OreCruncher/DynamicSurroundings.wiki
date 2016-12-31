@@ -79,5 +79,8 @@ Steam rising from Water
 Fireflies and Speech Bubble
 [[https://raw.githubusercontent.com/OreCruncher/DynamicSurroundings/master/docs/images/speechfireflies.png]]
 
+Waterfalls
+[[https://raw.githubusercontent.com/OreCruncher/DynamicSurroundings/master/docs/images/watersplash.png]]
+
 Potion HUD
 [[https://raw.githubusercontent.com/OreCruncher/DynamicSurroundings/master/docs/images/potionhud.png]]

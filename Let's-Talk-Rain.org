@@ -27,3 +27,4 @@ The areas where Dynamic Surroundings alters Minecraft data for rain are as follo
 + You can customize the rain intensity threshold for when background thunder can take place.  Change the "Rain Intensity for Background Thunder" to the desired value.
 + You can disable background thunder by setting it to a value larger than 1.  If done on a server, no attached clients will receive events.  If done on a client it will ignore whatever messages the server sends.
 + The thunder sound that is played are ones provided by Dynamic Surroundings.
++ If the mod Localized Weather and Stormfronts (Weather2) is installed rain mechanics will be disabled.  Weather2 supplies a lot of weather related mechanics and Dynamic Surroundings would interfere.

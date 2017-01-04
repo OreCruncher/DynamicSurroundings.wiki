@@ -155,7 +155,7 @@ Returns TRUE if the player dimension is either Overworld or Nether.
     "sounds":[
 	{
 		"sound":"dsurround:owl",
-		"conditions":"player.dimensionName == 'Overworld' && isNotRaining && isNight",
+		"conditions":"player.dimensionName == 'Overworld' && weather.isNotRaining && isNight",
 		"soundType":"spot",
 		"volume":0.3
 	},

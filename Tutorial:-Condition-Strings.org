@@ -102,7 +102,7 @@ The expression must generate a TRUE or FALSE result.  Any other result will caus
 |player.isWet|boolean|Player is getting rained on, swimming, or underwater|
 |player.lightLevel|float|Light level calculated at the player's legs|
 |player.luck|float|The player's luck|
-|player.temperature|Current temperature the player is feeling: 'icy', 'cold', 'mild', 'warm', or 'hot'|
+|player.temperature|string|Current temperature the player is feeling: 'icy', 'cold', 'mild', 'warm', or 'hot'|
 
 |weather.isNotRaining|boolean|Not raining/snowing|
 |weather.isNotThundering|boolean|Not thundering (not in a storm)|

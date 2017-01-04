@@ -49,8 +49,8 @@ The expression must generate a TRUE or FALSE result.  Any other result will caus
 
 ***** Built-in Variables
 |Variable|Type|Description
-|TRUE|Indicates true.  Has a value of 1.|
-|FALSE|Indicates false.  Has a value of 0.|
+|TRUE|boolean|Indicates true.  Has a value of 1.|
+|FALSE|boolean|Indicates false.  Has a value of 0.|
 
 |hasSky|boolean|Indicates if the world has a sky|
 |isAuroraVisible|boolean|Indicates if the world can have auroras|

@@ -109,7 +109,7 @@ The expression must generate a TRUE or FALSE result.  Any other result will caus
 |weather.isRaining|boolean|Is raining/snowing|
 |weather.isThundering|boolean|Is thundering (in a storm)|
 |weather.rainfall|float|Amount of rainfall if currently raining/snowing|
-|weather.temperature|Weather temperature: 'icy', 'cold', 'mild', 'warm', 'hot'|
+|weather.temperature|string|Weather temperature: 'icy', 'cold', 'mild', 'warm', 'hot'|
 |weather.temperatureValue|float|Weather temperature value|
 
 -------

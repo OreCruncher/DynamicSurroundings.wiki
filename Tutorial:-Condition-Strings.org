@@ -48,51 +48,69 @@ The expression must generate a TRUE or FALSE result.  Any other result will caus
 |ONEOF(exp,v1,...)|Determines if the result of the expression matches any of the specified values|
 
 ***** Built-in Variables
-|Variables|Description|
-|---------+-----------|
+|Variable|Type|Description
 |TRUE|Indicates true.  Has a value of 1.|
 |FALSE|Indicates false.  Has a value of 0.|
-|isRaining|If it is currently raining|
-|isNotRaining|Inverse of isRaining; same as NOT(isRaining)|
-|isDay|It is currently daylight|
-|isNight|Inverse of isDay; same as NOT(isDay)|
-|isSunrise|It is currently sunrise|
-|isSunset|It is currently sunset|
-|isAuroraVisible|The player dimension can display auroras|
-|moonPhaseFactor|The current phase of the moon|
-|hasSky|The player dimension has a sky|
-|season|Current season if supported.  Possible values are "none", "spring", "summer", "autumn", and "winter".|
-|player.isHurt|Indicates if the players health is below the configured threshold|
-|player.isHungry|Indicates if the player's food level is below the configured threshold|
-|player.isBurning|The player is on fire|
-|player.isSuffocating|The player is out of air|
-|player.isFlying|The player is flying|
-|player.isSprinting|The player is sprinting|
-|player.isInLava|The player is currently swimming in lava|
-|player.isInvisible|The player is invisible|
-|player.isBlind|The player is affected by the Blindness potion effect|
-|player.isInWater|The player is currently swimming in water|
-|player.isRiding|The player is mounted on a mob such as a horse or pig|
-|player.isOnGround|The player is standing on the ground|
-|player.isMoving|The player is moving|
-|player.isInside|The player is considered inside a structure|
-|player.isUnderground|The player is considered underground|
-|player.isInSpace|The player is considered at a very high Y level|
-|player.isInClouds|The player is around the dimension cloud height|
+
+|hasSky|boolean|Indicates if the world has a sky|
+|isAuroraVisible|boolean|Indicates if the world can have auroras|
+|isDay|boolean|Current celestial angle of the sun indicates daytime|
+|isNight|boolean|Not day|
+|isSunrise|boolean|Current celestial angle of the sun indicates sunrise|
+|isSunset|boolean|Current celestial angle of the sun indicates sunset|
+|moonPhaseFactor|float|Phase of the moon: 0.0, 0.25, 0.5, 0.75, 1.0|
+|season|string|Name of the current season if supported: 'noseason', 'spring', 'summer', 'autumn', 'winter'|
+
+|biome.isDry|boolean|The player biome does not have rainfall|
+|biome.isFoggy|boolean|The player biome has fog|
+|biome.isHumid|boolean|The player biome has a rainfall value > 0.8|
+|biome.name|string|Name of the player biome|
+|biome.rainfall|float|The rainfall rating of the player biome|
+|biome.temperature|string|The temperature rating of the player biome: 'icy', 'cold', 'mild', 'warm', 'hot'|
+|biome.temperatureValue|float|The temperature value of the player biome|
+
+|player.X|float|Player's X coordinate|
+|player.Y|float|Player's Y coordinate (elevation)|
+|player.Z|float|Player's Z coordinate|
+|player.canRainOn|boolean|The player can get rained on in the current location|
+|player.canSeeSky|boolean|The player can see sky from the current location|
+|player.dimension|float|Dimension ID of the current player dimension|
+|player.dimensionName|string|Dimension name of the current player dimension|
+|player.food.saturation|float|The player's current food saturation level|
+|player.food.level|float|The player's current food level (i.e. number of hams)|
+|player.health|float|The player's current health level|
+|player.maxHealth|float|The player's max health|
+|player.inBoat|boolean|Player is currently in a boat|
+|player.isBlind|boolean|Player has the blindness potion effect|
+|player.isBurning|boolean|Player is on fire|
+|player.isFlying|boolean|Player is flying|
+|player.isHungry|boolean|Indicates if the player's food level is below the configured threshold|
+|player.isHurt|boolean|Indicates if the players health is below the configured threshold|
+|player.isInClouds|boolean|The player is around the dimension cloud height|
+|player.isInLava|boolean|The player is currently swimming in lava|
+|player.isInSpace|boolean|The player is considered at a very high Y level|
+|player.isInWater|boolean|The player is currently swimming in water|
+|player.isInside|boolean|The player is considered inside a structure|
+|player.isInvisible|boolean|The player is invisible|
+|player.isMoving|boolean|The player is moving|
+|player.isOnGround|boolean|The player is standing on the ground|
+|player.isRiding|boolean|The player is mounted on a mob such as a horse or pig|
+|player.isSprinting|boolean|The player is sprinting|
+|player.isSuffocating|boolean|The player is out of air|
+|player.isUnderground|boolean|The player is considered underground|
+|player.isUnderwater|boolean|The player's head is in a liquid block|
+|player.isWet|boolean|Player is getting rained on, swimming, or underwater|
+|player.lightLevel|float|Light level calculated at the player's legs|
+|player.luck|float|The player's luck|
 |player.temperature|Current temperature the player is feeling: 'icy', 'cold', 'mild', 'warm', or 'hot'|
-|player.dimension|The dimension id of the dimension the player is in|
-|player.dimensionName|The name of the dimension the player is in|
-|player.Y|The players current elevation|
-|player.health|The player's current health level|
-|player.maxHealth|The player's max health|
-|player.luck|The player's luck|
-|player.food.saturation|The player's current food saturation level|
-|player.food.level|The player's current food level (i.e. number of hams)|
-|biome.name|The players current biome (e.g. "Plains")|
-|biome.temperature|Similar to player.temperature, but it is the temperature of the current player biome|
-|biome.isFoggy|There is some sort of fog effect being applied|
-|biome.isHumid|The player biome has high rainfall|
-|biome.isDry|The player biome has no rainfall|
+
+|weather.isNotRaining|boolean|Not raining/snowing|
+|weather.isNotThundering|boolean|Not thundering (not in a storm)|
+|weather.isRaining|boolean|Is raining/snowing|
+|weather.isThundering|boolean|Is thundering (in a storm)|
+|weather.rainfall|float|Amount of rainfall if currently raining/snowing|
+|weather.temperature|Weather temperature: 'icy', 'cold', 'mild', 'warm', 'hot'|
+|weather.temperatureValue|float|Weather temperature value|
 
 -------
 *** Examples

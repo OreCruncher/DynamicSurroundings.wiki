@@ -30,6 +30,7 @@ The expression must generate a TRUE or FALSE result.  Any other result will caus
 |==|Equivalent|'this' == 'that'|
 |!=|Not Equal|9 != 10|
 |<>|Not Equal|9 <> 10|
+|!|Not|Inverts a logical value|
 
 ***** Built-in Functions
 |Function|Description|

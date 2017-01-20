@@ -1,1 +1,14 @@
-Placeholder
+*For versions v3.2.2.0+*
+
+Sound Overlays are additional acoustics added by Dynamic Surroundings over and above the basic block sounds for footsteps.  These sounds augment the block acoustic selection to provide additional richness to the auditory experience.  (I am getting paid by the big words I use.)
+
+**** Armor Sound Overlay
+
+The armor the player is wearing in the chest, leggings, and foot slot will produce additional sounds based on it's type.  Currently there are four classes of armor:
+
++ None - no armor
++ Light - leather armor
++ Crystal - diamond armor
++ Heavy - iron/gold armor
+
+When playing a footstep sound Dynamic Surroundings will evaluate the armor worn in the foot, leggings, and chest slots.  Based on that type an acoustic profile is selected and played.  If a player is wearing different classes of armor Dynamic Surroundings will pick the heaviest one defined by the list order above.  For example, if the player is wearing a leather chestplate and iron leggings, the Heavy acoustic profile will be selected for play.

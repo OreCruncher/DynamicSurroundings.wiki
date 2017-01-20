@@ -11,4 +11,6 @@ The armor the player is wearing in the chest, leggings, and foot slot will produ
 + Crystal - diamond armor
 + Heavy - iron/gold armor
 
-When playing a footstep sound Dynamic Surroundings will evaluate the armor worn in the foot, leggings, and chest slots.  Based on that type an acoustic profile is selected and played.  If a player is wearing different classes of armor Dynamic Surroundings will pick the heaviest one defined by the list order above.  For example, if the player is wearing a leather chestplate and iron leggings, the Heavy acoustic profile will be selected for play.
+When playing a footstep sound Dynamic Surroundings will evaluate the armor worn in the foot, leggings, and chest slots.  Based on that type an acoustic profile is selected and added to the blocks acoustic play list.  If a player is wearing different classes of armor Dynamic Surroundings will pick the heaviest one defined by the list order above.  For example, if the player is wearing a leather chest plate and iron leggings, the Heavy acoustic profile will be selected for play.
+
+If the armor sound effect is not desired it can be turned off in the Dynamic Surroundings configuration settings.

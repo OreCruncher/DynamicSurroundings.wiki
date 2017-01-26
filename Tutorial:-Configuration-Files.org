@@ -64,3 +64,4 @@ For those that have created configuration files for previous Dynamic Surrounding
 + For block configurations, the elements under the older "entries" tag get placed under the new "blocks" tag.
 + For dimension configurations, the elements under the older "entries" tag get placed under the new "dimensions" tag.
 + "footsteps" and "forgeMappings" are new to this release and information related to those entries can be found in other tutorials.
++ Look at the [[https://github.com/OreCruncher/DynamicSurroundings/blob/master/src/main/resources/assets/dsurround/data/enderio.json][Ender IO support file]] for a fairly minimal Json that has the upper level tags declared.

@@ -1,5 +1,3 @@
-*1.10.2-3.1.5.0+*
-
 When it comes to weather Minecraft has two time windows it uses:
 
 + Rain interval.  The amount of time it will rain, or the amount of time between rain windows.

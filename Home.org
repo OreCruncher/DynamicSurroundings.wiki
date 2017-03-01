@@ -12,11 +12,17 @@ Downloads can be found on [[http://minecraft.curseforge.com/projects/dynamic-sur
 + [[http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2134067-better-rain-v0-15-bug-fixes][Better Rain mod by Wirsbo]]
 + [[http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1287376-1-4-7-aurora-rubealis-v1-0-1-auroras-in-minecraft][Aurora Rubealis by MrRube]]
 + [[http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1290546-presence-footsteps-an-overly-complicated-sound][Presence Footsteps by Hurricaaane]]
++ [[https://github.com/OreCruncher/DynamicSurroundings/blob/master/README.md][Complete list of attributions for sounds can be found in the README]]
+
 *** Suggested Companions
 + [[http://minecraft.curseforge.com/projects/stellar-sky][Stellar Sky]]
 + [[http://minecraft.curseforge.com/projects/biomes-o-plenty][Biomes O'Plenty]]
 + [[http://minecraft.curseforge.com/projects/sound-filters][Sound Filters]]
 + [[https://minecraft.curseforge.com/projects/truetype-font-replacement][TrueType Font Replacement]]
++ [[https://minecraft.curseforge.com/projects/fancy-block-particles][Fancy Block Particles]]
++ [[http://asie.pl/foamfix/][FoamFix]]
++ [[http://www.minecraftforum.net/forums/mapping-and-modding/resource-packs/2339463-extremely-realistic-clouds-pack-60-000-downloads][Clouds Pack]] (requires [[http://optifine.net/home][OptiFine]])
+
 *** Features
 
 ****** Storms

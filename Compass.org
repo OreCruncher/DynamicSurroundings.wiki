@@ -7,6 +7,6 @@ There are 7 styles of compass available: 0-3 variations of the classic "bar" sty
 Options for configuring the compass HUD are available in the configuration GUI.
 
 Notes:
-* Does not require server side support to function.
-* Compass can be held in either hand.  If held in the offhand it will leave the mainhand available for tools or weapons.
-* Feature can be turned off.
++ Does not require server side support to function.
++ Compass can be held in either hand.  If held in the offhand it will leave the mainhand available for tools or weapons.
++ Feature can be turned off.

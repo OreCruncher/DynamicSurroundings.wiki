@@ -5,3 +5,5 @@ When a player holds a Minecraft compass a HUD will be displayed around the cross
 There are 7 styles of compass available: 0-3 variations of the classic "bar" style compass, and 4-6 are compass rose style.  The one pictured above is style 4.
 
 Options for configuring the compass HUD are available in the configuration GUI.
+
+###Notes:###

@@ -1,1 +1,3 @@
-**Place holder**
+[[https://raw.githubusercontent.com/OreCruncher/DynamicSurroundings/master/docs/images/compass.png]]
+
+When a player holds a Minecraft compass a HUD will be displayed around the crosshairs.

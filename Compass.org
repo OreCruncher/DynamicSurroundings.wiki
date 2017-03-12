@@ -1,3 +1,7 @@
 [[https://raw.githubusercontent.com/OreCruncher/DynamicSurroundings/master/docs/images/compass.png]]
 
-When a player holds a Minecraft compass a HUD will be displayed around the crosshairs.
+When a player holds a Minecraft compass a HUD will be displayed around the crosshairs.  This HUD will give location information as well as player facing.  The compass can be held in either hand.
+
+There are 7 styles of compass available: 0-3 variations of the classic "bar" style compass, and 4-6 are compass rose style.  The one pictured above is style 4.
+
+Options for configuring the compass HUD are available in the configuration GUI.

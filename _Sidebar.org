@@ -4,6 +4,7 @@
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Aurora-Borealis][Aurora Borealis]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Potion-HUD][Potion HUD]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Compass-HUD][Compass HUD]]
++ [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Light-Level-HUD][Light Level HUD]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Sound-Overlay][Sound Overlays]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Speech-Bubbles][Speech Bubbles]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Entity-Chat][Entity Chat]]

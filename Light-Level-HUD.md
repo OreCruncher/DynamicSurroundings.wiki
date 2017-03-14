@@ -2,7 +2,7 @@
 
 The Light Level HUD provides information related to block light levels.  This information can be used to determine potential mob spawn locations as well as placing of light sources.  The HUD can be turned on/off using the L key (by default).
 
-###Controls###
+****Controls
 + L toggles HUD on/off
 + CTRL+L toggles between block light and block+skylight values
 + SHIFT+L toggles display of light levels on "safe" blocks (mobs don't spawn on safe blocks)

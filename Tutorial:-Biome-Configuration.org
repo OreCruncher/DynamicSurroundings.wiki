@@ -174,41 +174,7 @@ This rule matches all biomes that have =forest=, =cherry=, and =orchard= in thei
 This value determines what sound to play.  It is in a ResourceString format.  As an example, "dsurround:crickets" tells Minecraft to play the sound "crickets" from the mod "dsurround".  This can be any valid sound reference, whether it is from Minecraft, Dynamic Surroundings, or another mod.  For example, if you want to play the Minecart movement sound you could use "minecraft:minecart.base", or want to use the Minecraft flame sound "minecraft:fire.fire".
 
 ****** Conditions
-The =conditions= [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Regular-Expressions][regular expression]] operates on a string that is built with various tokens that represent the player's current environment.  For example, if it is daytime and is raining the condition string the regex will operate on is "day raining".  If the sound =conditions= regex matches the condition string the sound will be selected for play.
-
-This tables describes the tokens that can be present in the condition string.  These tokens are separated by the hash =#= character.
-
-|Token|Context|Comment|
-|-----+-------+-------|
-|day|World|It is daytime.  Exclusive of night.|
-|night|World|It is nighttime.  Exclusive of day.|
-|raining|World|Currently raining.|
-|<DIMENSION>|World|Name of the player dimension (i.e. Overworld)|
-|<SEASON>|World|Current season (winter, spring, summer, fall) if CalendarAPI installed, otherwise "noseason".|
-|fog|World|Current fog level at the player location is >= 0.01|
-|dry|World|Current player biome is dry (no rain).|
-|humid|World|Current player biome is humid.|
-|tcocean|World|Temp category of the player biome is ocean.|
-|tccold|World|Temp category of the player biome is cold.|
-|tcmedium|World|Temp category of the player biome is medium.|
-|tcwarm|World|Temp category of the player biome is warm|
-|hurt|Player|40% or less health remaining.|
-|hungry|Player|40% or less food bar remaining.|
-|burning|Player|On fire.|
-|noair|Player|Suffocating (no air).|
-|flying|Player|Is flying.|
-|sprinting|Player|Is sprinting.|
-|inlava|Player|Standing in lava.|
-|inwater|Player|Standing in water.|
-|invisible|Player|Is invisible.|
-|blind|Player|Blindness potion effect active.|
-|ridingminecart|Player|Riding a minecart.|
-|ridinghorse|Player|Riding a horse.|
-|ridingboat|Player|Riding a boat.|
-|ridingpig|Player|Riding a pig.|
-|riding|Player|Riding something that isn't known.|
-|freezing|Player|Temp at the player location is freezing.|
-|inside|Player|The player appears to be inside a structure.|
+See [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Condition-Strings][Tutorial: Condition Strings]].
 
 ****** Volume
 Normally a sound will be played at a volume of 1.0F as a default.  Sometimes the supplied sound is too loud so specifying a lower volume would be appropriate.  You will have to experiment to find the right value for the sound you are playing.

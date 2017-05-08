@@ -54,9 +54,42 @@ The expression must generate a TRUE or FALSE result.  Any other result will caus
 |moonPhaseFactor|float|Phase of the moon: 0.0, 0.25, 0.5, 0.75, 1.0|
 |season|string|Name of the current season if supported: 'noseason', 'spring', 'summer', 'autumn', 'winter'|
 
-|biome.isDry|boolean|The player biome does not have rainfall|
-|biome.isFoggy|boolean|The player biome has fog|
-|biome.isHumid|boolean|The player biome has a rainfall value > 0.8|
+|battle.inBattle|boolean|Whether a battle is taking place near the player (v3.4.1.1+)|
+|battle.isBoss|boolean|A boss is involved in a battle (v3.4.1.1+)|
+|battle.isDragon|boolean|The Ender Dragon is battling (v3.4.1.1+)|
+|battle.isWither|boolean|The Wither is battling (v3.4.1.1+)|
+
+|biome.isBEACH|boolean|The current player biome has the BEACH trait (v3.4.1.0+)|
+|biome.isCOLD|boolean|The current player biome has the COLD trait (v3.4.1.0+)|
+|biome.isCONIFEROUS|boolean|The current player biome has the CONIFEROUS trait (v3.4.1.0+)|
+|biome.isDEAD|boolean|The current player biome has the DEAD trait (v3.4.1.0+)|
+|biome.isDENSE|boolean|The current player biome has the DENSE trait (v3.4.1.0+)|
+|biome.isDRY|boolean|The current player biome has the DRY trait (v3.4.1.0+)|
+|biome.isEND|boolean|The current player biome has the END trait (v3.4.1.0+)|
+|biome.isFOREST|boolean|The current player biome has the FOREST trait (v3.4.1.0+)|
+|biome.isHILLS|boolean|The current player biome has the HILLS trait (v3.4.1.0+)|
+|biome.isHOT|boolean|The current player biome has the HOT trait (v3.4.1.0+)|
+|biome.isJUNGLE|boolean|The current player biome has the JUNGLE trait (v3.4.1.0+)|
+|biome.isLUSH|boolean|The current player biome has the LUSH trait (v3.4.1.0+)|
+|biome.isMAGICAL|boolean|The current player biome has the MAGICAL trait (v3.4.1.0+)|
+|biome.isMESA|boolean|The current player biome has the MESA trait (v3.4.1.0+)|
+|biome.isMOUNTAIN|boolean|The current player biome has the MOUNTAIN trait (v3.4.1.0+)|
+|biome.isMUSHROOM|boolean|The current player biome has the MUSHROOM trait (v3.4.1.0+)|
+|biome.isNETHER|boolean|The current player biome has the NETHER trait (v3.4.1.0+)|
+|biome.isOCEAN|boolean|The current player biome has the OCEAN trait (v3.4.1.0+)|
+|biome.isPLAINS|boolean|The current player biome has the PLAINS trait (v3.4.1.0+)|
+|biome.isRARE|boolean|The current player biome has the RARE trait (v3.4.1.0+)|
+|biome.isRIVER|boolean|The current player biome has the RARE trait (v3.4.1.0+)|
+|biome.isSANDY|boolean|The current player biome has the SANDY trait (v3.4.1.0+)|
+|biome.isSAVANNA|boolean|The current player biome has the SAVANNA trait (v3.4.1.0+)|
+|biome.isSNOWY|boolean|The current player biome has the SNOWY trait (v3.4.1.0+)|
+|biome.isSPARSE|boolean|The current player biome has the SPARSE trait (v3.4.1.0+)|
+|biome.isSPOOKY|boolean|The current player biome has the SPOOKY trait (v3.4.1.0+)|
+|biome.isSWAMP|boolean|The current player biome has the SWAMP trait (v3.4.1.0+)|
+|biome.isVOID|boolean|The current player biome has the VOID trait (v3.4.1.0+)|
+|biome.isWASTELAND|boolean|The current player biome has the WASTELAND trait (v3.4.1.0+)|
+|biome.isWATER|boolean|The current player biome has the WATER trait (v3.4.1.0+)|
+|biome.isWET|boolean|The current player biome has the WET trait (v3.4.1.0+)|
 |biome.name|string|Name of the player biome|
 |biome.rainfall|float|The rainfall rating of the player biome|
 |biome.temperature|string|The temperature rating of the player biome: 'icy', 'cold', 'mild', 'warm', 'hot'|

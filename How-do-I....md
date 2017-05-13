@@ -1,4 +1,4 @@
-How do I...
+This page contains a list of frequently asked "How do I..." questions related to configuring Dynamic Surroundings.  If you have something that is not covered on this list check out the [CurseForge](https://minecraft.curseforge.com/projects/dynamic-surroundings) page for the mod or shoot me a PM.
 
 [How do I turn off dust storm effects?](#how-do-I-turn-off-dust-storm-effects)
 

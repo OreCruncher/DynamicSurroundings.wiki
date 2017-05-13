@@ -25,7 +25,7 @@ Some players using shaders do not like the combined effect of Dynamic Surroundin
 {
     "biomes": [
         {
-            "conditions": "*",
+            "biomeName": "*",
             "_comment": "DS pre v3.4.1.0 Turns off dust effects for all biomes",
             "dust": false
         }

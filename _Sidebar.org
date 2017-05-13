@@ -18,7 +18,7 @@
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Commands][/ds]]
 
 *Tutorials*
-+ [[https://github.com/OreCruncher/DynamicSurroundings/wiki/How-do-I...][How do I...]]
++ [[https://github.com/OreCruncher/DynamicSurroundings/wiki/How-do-I][How do I...]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Regular-Expressions][Regular Expressions]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Acoustic-Profiles][Acoustic Profiles]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Configuration-Files][Tutorial: Configuration Files]]

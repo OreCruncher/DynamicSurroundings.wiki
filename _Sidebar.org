@@ -1,3 +1,5 @@
+*Releases*
+
 *General*
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/How-to-Contribute][How to Contribute]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Let's-Talk-Rain][Let's Talk Rain]]

@@ -1,6 +1,5 @@
-*Releases*
-
 *General*
++ [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Release-Summary][Release Summary]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/How-to-Contribute][How to Contribute]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Let's-Talk-Rain][Let's Talk Rain]]
 + [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Aurora-Borealis][Aurora Borealis]]

@@ -1,6 +1,6 @@
 This page contains lists the features of Dynamic Surroundings for Minecraft versions 1.10.2 and 1.11.x.
 
-[v3.4.5.1](#v3.4.5.1)
+[v3.4.5.1](#v3451)
 
 ### v3.4.5.1
 

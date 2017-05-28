@@ -1,4 +1,6 @@
-v3.4.5.1 for Minecraft 1.10.2 and 1.11.x
+[v3.4.5.1](#v3.4.5.1)
+
+### v3.4.5.1 for Minecraft 1.10.2 and 1.11.x
 
 + Auroras are 100% client side!  This means that the aurora effect will render even though a server may not have Dynamic Surroundings installed.
 + Auroras render as a panorama in the northern sky rather than as bands hovering above the terrain.  Gives more of the borealis feel I think.

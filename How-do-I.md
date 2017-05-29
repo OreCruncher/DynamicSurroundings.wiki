@@ -1,6 +1,7 @@
 This page contains a list of frequently asked "How do I..." questions related to configuring Dynamic Surroundings.  If you have something that is not covered on this list check out the [CurseForge](https://minecraft.curseforge.com/projects/dynamic-surroundings) page for the mod or shoot me a PM.
 
-[How do I turn off dust storm effects?](#how-do-I-turn-off-dust-storm-effects)
++ [How do I turn off dust storm effects?](#how-do-I-turn-off-dust-storm-effects)
++ [I have Sound Physics installed and the sound is too loud/low.  How do I fix it?](#i-have-sound-physics-installed-and-the-sound-is-too-loudlow--how-do-i-fix-it)
 
 ### How do I turn off dust storm effects?
 
@@ -32,3 +33,7 @@ Some players using shaders do not like the combined effect of Dynamic Surroundin
     ]
 }
 ```
+
+### I have Sound Physics installed and the sound is too loud/low.  How do I fix it?
+
+Sound Physics is written with Vanilla in mind.  In my experience it does not work well with Dynamic Surroundings.  I personally use Sound Filters and haven't had any issues.

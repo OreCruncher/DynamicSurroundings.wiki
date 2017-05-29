@@ -2,6 +2,7 @@ This page contains a list of frequently asked "How do I..." questions related to
 
 + [How do I turn off dust storm effects?](#how-do-I-turn-off-dust-storm-effects)
 + [I have Sound Physics installed and the sound is too loud/low.  How do I fix it?](#i-have-sound-physics-installed-and-the-sound-is-too-loudlow--how-do-i-fix-it)
++ [How do I turn off Nether weather effects?](#how-do-i-turn-off-the-nether-weather-effects)
 
 ### How do I turn off dust storm effects?
 

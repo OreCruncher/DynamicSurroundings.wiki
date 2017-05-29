@@ -37,3 +37,20 @@ Some players using shaders do not like the combined effect of Dynamic Surroundin
 ### I have Sound Physics installed and the sound is too loud/low.  How do I fix it?
 
 Sound Physics is written with Vanilla in mind.  In my experience it does not work well with Dynamic Surroundings.  I personally use [Sound Filters](https://minecraft.curseforge.com/projects/sound-filters?gameCategorySlug=mc-mods&projectID=222789) and haven't had any issues.
+
+### How do I turn off the Nether weather effects?
+
+To turn off Nether weather effects you will need to [create an external configuration file](https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Configuration-Files) that contains the following:
+
+```
+{
+    "dimensions": [
+        {
+            "dimId": -1,
+            "weather": false,
+            "fog": false,
+            "haze": false
+        }
+    ]
+}
+```

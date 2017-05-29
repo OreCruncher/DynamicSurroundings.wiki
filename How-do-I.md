@@ -36,4 +36,4 @@ Some players using shaders do not like the combined effect of Dynamic Surroundin
 
 ### I have Sound Physics installed and the sound is too loud/low.  How do I fix it?
 
-Sound Physics is written with Vanilla in mind.  In my experience it does not work well with Dynamic Surroundings.  I personally use Sound Filters and haven't had any issues.
+Sound Physics is written with Vanilla in mind.  In my experience it does not work well with Dynamic Surroundings.  I personally use [Sound Filters](https://minecraft.curseforge.com/projects/sound-filters?gameCategorySlug=mc-mods&projectID=222789) and haven't had any issues.

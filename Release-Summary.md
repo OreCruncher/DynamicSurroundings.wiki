@@ -4,7 +4,7 @@ This page contains lists the features of Dynamic Surroundings for Minecraft vers
 
 ### v3.4.5.3?
 
-+ Auroras are 100% client side!  This means that the aurora effect will render even though a server may not have Dynamic Surroundings installed.
++ Auroras are 100% client side!  This means that the aurora effect will render even though a server may not have Dynamic Surroundings installed.  The RNG is seeded with the current Minecraft day so all players would see a similar aurora.
 + Auroras render as a panorama in the northern sky rather than as bands hovering above the terrain.  Gives more of the borealis feel I think.
 + Biome matching rules now use traits rather than regex matching based on name.  Should provide better support for biomes that Dynamic Surroundings is not aware of.
 + Battle Music.  Special music sound tracks will play when battle is taking place nearby.  The Wither and Dragon have their own special music.  Currently this feature is turned off by default.
@@ -28,3 +28,4 @@ This page contains lists the features of Dynamic Surroundings for Minecraft vers
 + Option to disable auto-restart of crashed sound system.
 + Turning off desert and biome fog effects will turn off all fog processing in Dynamic Surroundings.  Intended to address compatibility issues with certain mod combinations, such as BoP + OptiFine + Dynamic Surroundings.
 + Per dimension configuration option to control dimension wide fog effects.  Improves compatibility with mods like Galacticraft.
++ Bunch of performance/responsiveness tweaks.

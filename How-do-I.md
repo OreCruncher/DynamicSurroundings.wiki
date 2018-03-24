@@ -3,6 +3,7 @@ This page contains a list of frequently asked "How do I..." questions related to
 + [How do I turn off dust storm effects?](#how-do-I-turn-off-dust-storm-effects)
 + [I have Sound Physics installed and the sound is too loud/low.  How do I fix it?](#i-have-sound-physics-installed-and-the-sound-is-too-loudlow--how-do-i-fix-it)
 + [How do I turn off Nether weather effects?](#how-do-i-turn-off-the-nether-weather-effects)
++ [How do I enable Auroras for all biomes?](#how-do-i-enable-auroras-for-all-biomes)
 
 ### How do I turn off dust storm effects?
 
@@ -51,6 +52,21 @@ To turn off Nether weather effects you will need to [create an external configur
             "weather": false,
             "fog": false,
             "haze": false
+        }
+    ]
+}
+```
+
+### How do I enable Auroras for all biomes?
+It is pretty easy to enable Auroras for all biomes.  To do this will require [creating an external configuration file](https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Configuration-Files) that contains the following:
+
+```
+{
+    "biomes": [
+        {
+            "conditions": "TRUE",
+            "_comment": "Always display aurora",
+            "aurora": true
         }
     ]
 }

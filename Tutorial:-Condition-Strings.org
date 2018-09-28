@@ -177,7 +177,7 @@ Returns TRUE if the player dimension is either Overworld or Nether.
 
 #+BEGIN_EXAMPLE
 {
-    "biomeName":"(?i)(.*taiga.*|.*snow.*forest.*)",
+    "conditions":"match('(?i)(.*taiga.*|.*snow.*forest.*)', biome.name)",
     "sounds":[
 	{
 		"sound":"dsurround:owl",

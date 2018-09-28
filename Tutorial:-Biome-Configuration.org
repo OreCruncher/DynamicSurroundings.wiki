@@ -84,6 +84,20 @@ Set a biome fog for magical biomes that is blue in color but less dense than swa
 }
 #+END_EXAMPLE
 
+The example above matches a biome that has "magic" in it's name.  You could use Forge's biome properties to match biomes that are marked as magic by doing the following:
+
+#+BEGIN_EXAMPLE
+{
+    "biomes":[
+        {
+            "conditions":"biome.isMAGICAL",
+	    "fog":true,
+	    "fogDensity":0.02,
+	    "fogColor":"0,191,255"
+	}
+}
+#+END_EXAMPLE
+
 Make it so auroras can trigger when a player is standing in a Plains biome:
 
 #+BEGIN_EXAMPLE

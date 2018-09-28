@@ -3,6 +3,6 @@ There are two ways that Dynamic Surroundings provides sound and effect support f
 + Using the Forge dictionary ore assocations.  For example, if a modded block is added to the "woodPlanks" dictionary entry then it will have the same footstep sounds as Minecraft's wood planks.
 + Built-in support.  This will be needed to get extra effects, like floor squeaks when walked upon.
 
-A list of mod configuration files can be found [[https://github.com/OreCruncher/DynamicSurroundings/tree/master/src/main/resources/assets/dsurround/dsurround/data][here]].
+A list of mod configuration files that provide "built-in" support can be found [[https://github.com/OreCruncher/DynamicSurroundings/tree/master/src/main/resources/assets/dsurround/dsurround/data][here]].
 
 You can create your own configuration files to provide support for other mods.  You can find information on how to do that starting with [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Configuration-Files][Tutorial: Configuration Files]].

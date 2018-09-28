@@ -26,7 +26,7 @@ In order to define biome options the first thing that needs to be done is to cre
 {
     "biomes":[
         {
-            "biomeName":".*",
+            "conditions":"TRUE",
 	    "dust":true,
 	    "dustColor":"204,185,102",
 	    "fog":true,
@@ -38,7 +38,7 @@ In order to define biome options the first thing that needs to be done is to cre
 }
 #+END_EXAMPLE
 
-In the example above the =biomeName= is ".*".  This is a Java regex expression that essentially matches *any* biome name.  The result of this configuration is that every biome registered with Minecraft will have a dust effect when it is raining, and will have a background fog that is tinted a greenish color.  If you are not familiar with regex the =biomeName= could have been explicit, such as "Swampland".  In this case it would only match a biome that has the exact name of "Swampland".  Internally Dynamic Surroundings uses a Json config to set the initial state of the biomes in the Biome Registry.  The file can be found [[https://github.com/OreCruncher/DynamicSurroundings/blob/master/src/main/resources/assets/dsurround/data/dsurround.json][here]] if you are interested.
+In the example above =conditions= is "TRUE".  This condition string will always evaluate true for any biome.  The result of this configuration is that every biome registered with Minecraft will have a dust effect when it is raining, and will have a background fog that is tinted a greenish color.  If you wanted to match a specific biome, say "Swampland", the condition string would be "biome.name == 'Swampland'".  Internally Dynamic Surroundings uses a Json config to set the initial state of the biomes in the Biome Registry.  The file can be found [[https://github.com/OreCruncher/DynamicSurroundings/blob/master/src/main/resources/assets/dsurround/data/dsurround.json][here]] if you are interested.
 
 Not all parameter values have to be specified.  If they are not present in a config entry Dynamic Surroundings will continue to use the existing setting.  Do note, though, the higher level =entries= parameter.  This *must* be present for Dynamic Surroundings to process the file.  As an example this is the minimal do-nothing configuration Json configuration:
 
@@ -63,7 +63,7 @@ Set a general background haze for all biomes.  Good for the wasteland type feel.
 {
     "entries":[
         {
-            "biomeName":".*",
+            "conditions": "TRUE",
 	    "fog":true,
 	    "fogDensity":0.04,
 	    "fogColor":"64,64,64"
@@ -76,7 +76,7 @@ Set a biome fog for magical biomes that is blue in color but less dense than swa
 {
     "biomes":[
         {
-            "biomeName":"(?i).*magic.*",
+            "conditions":"matches('(?i).*magic.*', biome.name)",
 	    "fog":true,
 	    "fogDensity":0.02,
 	    "fogColor":"0,191,255"
@@ -90,7 +90,7 @@ Make it so auroras can trigger when a player is standing in a Plains biome:
 {
     "biomes":[
         {
-            "biomeName":"Plains",
+            "conditions":"biome.name == 'Plains'",
 	    "aurora":true
 	}
 }
@@ -102,7 +102,7 @@ Precipitation sucks.  Turn off rain/snow textures and water splashes.  Good for 
 {
     "biomes":[
         {
-            "biomeName":".*",
+            "conditions": "TRUE",
 	    "precipitation":false
 	}
 }
@@ -115,7 +115,7 @@ A background sound can be played while a player is standing in a biome that is c
 |Parameter|Value Type|Comment|
 |---------+----------+-------|
 |sound|String|The name of the sound resource to play.|
-|conditions|String|A [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Regular-Expressions][Java regex expression]] that match the condition for playing.|
+|conditions|String|A [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Condition-Strings][Conditions String]] that match the condition for playing.|
 |volume|float|The volume level at which to play the sound.|
 |pitch|float|The pitch to use when playing the sound.|
 |soundType|String|Indicates the type of sound. Possible values are "background", "spot", and "periodic".  Defaults to "background" if not specified.|
@@ -127,13 +127,13 @@ Before we get into the nitty gritty details here are some examples from the inte
 
 #+BEGIN_EXAMPLE
 	{
-		"biomeName":"(?i)(.*swamp.*)",
+		"conditions":"matches('(?i)(.*swamp.*)', biome.name)",
 		"fog":true,
 		"fogColor":"64,128,64",
 		"fogDensity":0.04
 	},
 	{
-		"biomeName":"(?i)(?!.*dead.*)(.*swamp.*)",
+		"biomeName":"matches('(?i)(?!.*dead.*)(.*swamp.*)', biome.name)",
 		"sounds":[
 			{
 				"sound":"dsurround:crickets",
@@ -151,7 +151,7 @@ Here is another example for forest like biomes:
 
 #+BEGIN_EXAMPLE
 	{
-		"biomeName": "(?i)(?!.*dead.*|.*fungi.*|.*frost.*|.*snow.*|.*kelp.*|.*wasteland.*)(.*forest.*|.*cherry.*|.*orchard.*|.*wood.*|.*wetland.*|.*grove.*|.*springs.*)",
+		"conditions": "matches('(?i)(?!.*dead.*|.*fungi.*|.*frost.*|.*snow.*|.*kelp.*|.*wasteland.*)(.*forest.*|.*cherry.*|.*orchard.*|.*wood.*|.*wetland.*|.*grove.*|.*springs.*)', biome.name)",
 		"spotSoundChance": 200,
 		"sounds": [
 			{
@@ -202,7 +202,7 @@ Sometimes a modpack author wants to reset the sound configuration for a biome be
 {
     "biomes":[
         {
-            "biomeName":".*",
+            "conditions":"TRUE",
             "soundReset":true,
             "sounds":[
                 {

@@ -8,7 +8,7 @@ The table below describes the various parameters that can be defined:
 
 |Parameter|Value Type|Comment|
 |---------+----------+-------|
-|biomeName|String|The biome for which these options apply.  Can be a [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Regular-Expressions][Java regex expression]].|
+|conditions|String|The biome for which these options apply.  See [[https://github.com/OreCruncher/DynamicSurroundings/wiki/Tutorial:-Condition-Strings][Conditions Strings]] for more information.|
 |precipitation|boolean|Supports rain/snow|
 |dust|boolean|Has dust particles when raining (deserts)|
 |dustColor|String|RGB triple that describes dust fog color|

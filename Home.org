@@ -1,6 +1,8 @@
 *** Welcome to Dynamic Surroundings!
 
-*This wiki is for the Dynamic Surroundings release for Minecraft 1.10.2/1.11.x!  If you are running a version for Minecraft 1.7.10 or 1.8.9 that wiki can be found [[https://github.com/OreCruncher/BetterRain][here]].*
+*If you are using Dynamic Surroundings 1.12.2-3.5.x+ you can find the new wiki on [[https://dynamicsurroundings.readthedocs.io/en/master/][Read the Docs]].*
+
+*This wiki is for the Dynamic Surroundings release for Minecraft 1.10.2/1.11.x1/1.12.2!  If you are running a version for Minecraft 1.7.10 or 1.8.9 that wiki can be found [[https://github.com/OreCruncher/BetterRain][here]].*
 
 Dynamic Surroundings alters the player's *visual* and *audible* experience in Minecraft, and does not alter game *mechanics*.  The player has a high degree of control over their experience, and modpack authors can customize biome and block effects based on their need.
 
